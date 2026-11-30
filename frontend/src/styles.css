@@ -24146,3 +24146,291 @@ body.fas-christmas-season .fasChristmasMessage { display: flex; }
   .fasMangerGlow { animation: none !important; }
 }
 
+/* =========================================================
+   FAS SEASONAL DESIGN SYSTEM — ALL PAGES
+   Christmas: Dec 1–25 | New Year: Dec 26–Jan 1
+   Original FAS palette resumes automatically Jan 2.
+   ========================================================= */
+
+/* Critical contrast repair: never inherit the pale hero-copy color
+   into the light event panel. This was causing near-white body text. */
+html[data-theme="light"] .heroNext,
+html[data-theme="light"] .heroNext p,
+html[data-theme="light"] .heroNext .heroNextEmpty,
+html[data-theme="light"] .heroNext .heroNextContent,
+html[data-theme="light"] .heroNext .heroNextContent p,
+html[data-theme="light"] .heroNext .heroNextSpeaker,
+html[data-theme="light"] .heroNext .heroNextTime {
+  color: #292723 !important;
+  -webkit-text-fill-color: #292723 !important;
+}
+html[data-theme="light"] .heroNext h2,
+html[data-theme="light"] .heroNext .heroNextContent h2,
+html[data-theme="light"] .heroNext strong {
+  color: #171716 !important;
+  -webkit-text-fill-color: #171716 !important;
+}
+html[data-theme="light"] .heroNext p,
+html[data-theme="light"] .heroNext .heroNextEmpty p {
+  opacity: 1 !important;
+}
+
+/* Christmas styling reaches every route and shared content section. */
+body.fas-christmas-season {
+  --black: #10271e;
+  --charcoal: #18382b;
+  --red: #873642;
+  --red-soft: #d7b4a0;
+  --ink: #202b23;
+  --muted: #59665c;
+  --ivory: #f5f3e9;
+  --line: #d8d4c3;
+  --soft: #f4f2e9;
+  background: #f8f7f1 !important;
+}
+body.fas-christmas-season .site {
+  background:
+    radial-gradient(ellipse at 8% 18%, rgba(33,85,62,.045), transparent 32%),
+    #f8f7f1;
+}
+body.fas-christmas-season .navbar {
+  background: rgba(13,35,26,.97) !important;
+  border-bottom: 1px solid rgba(210,181,124,.34) !important;
+  color: #f7f1e5;
+}
+body.fas-christmas-season .navbar nav,
+body.fas-christmas-season .navbar nav a,
+body.fas-christmas-season .menuBtn,
+body.fas-christmas-season .themeToggle {
+  color: #f0e8d8 !important;
+}
+body.fas-christmas-season .navCta,
+body.fas-christmas-season .primaryBtn {
+  background: linear-gradient(135deg, #1a4935, #10291f) !important;
+  border: 1px solid rgba(191,160,103,.55) !important;
+  color: #fff8e9 !important;
+}
+body.fas-christmas-season .section,
+body.fas-christmas-season .softSection,
+body.fas-christmas-season .eventsSection {
+  background-color: #f5f3e9 !important;
+}
+body.fas-christmas-season .darkSection,
+body.fas-christmas-season .supportSection {
+  background: linear-gradient(135deg, #0d241b, #17392b) !important;
+  color: #f7f1e5 !important;
+}
+body.fas-christmas-season .pillars article,
+body.fas-christmas-season .missionGrid > div,
+body.fas-christmas-season .eventCard,
+body.fas-christmas-season .storyCard,
+body.fas-christmas-season .blogCard,
+body.fas-christmas-season .sermonCard,
+body.fas-christmas-season .ebookCard,
+body.fas-christmas-season .heroNext,
+body.fas-christmas-season .devotionalHomeCard,
+body.fas-christmas-season .devotionsTodayCard,
+body.fas-christmas-season .devotionsCalendarShell,
+body.fas-christmas-season .devotionsUpcomingItem {
+  border-color: rgba(154,128,76,.42) !important;
+  box-shadow: 0 12px 32px rgba(31,48,35,.075);
+}
+body.fas-christmas-season .pillars article,
+body.fas-christmas-season .missionGrid > div,
+body.fas-christmas-season .eventCard,
+body.fas-christmas-season .storyCard,
+body.fas-christmas-season .blogCard {
+  background: linear-gradient(145deg, #fffefa, #f3f0e5) !important;
+}
+body.fas-christmas-season .pillars h3,
+body.fas-christmas-season .missionGrid h3,
+body.fas-christmas-season .eventCard h3,
+body.fas-christmas-season .storyCard p,
+body.fas-christmas-season .blogCard h3,
+body.fas-christmas-season .blogCard p,
+body.fas-christmas-season .section h2,
+body.fas-christmas-season .section p,
+body.fas-christmas-season .lead {
+  color: #26342a;
+}
+body.fas-christmas-season .sectionLabel,
+body.fas-christmas-season .eyebrow,
+body.fas-christmas-season .eventType,
+body.fas-christmas-season .sectionTop a {
+  color: #813b43 !important;
+}
+body.fas-christmas-season footer {
+  background: #10271e !important;
+  border-top-color: rgba(210,181,124,.3) !important;
+  color: #f1eadc !important;
+}
+body.fas-christmas-season footer p,
+body.fas-christmas-season footer strong,
+body.fas-christmas-season footer div:last-child {
+  color: #e8ddc6 !important;
+}
+body.fas-christmas-season .fasChristmasWelcome {
+  background: linear-gradient(90deg, #10291f, #214936 50%, #10291f);
+}
+
+/* Christmas dark mode: keep every content surface and its text legible. */
+html[data-theme="dark"] body.fas-christmas-season .site {
+  background: #101a15;
+}
+html[data-theme="dark"] body.fas-christmas-season .section,
+html[data-theme="dark"] body.fas-christmas-season .softSection,
+html[data-theme="dark"] body.fas-christmas-season .eventsSection {
+  background: #121f18 !important;
+}
+html[data-theme="dark"] body.fas-christmas-season .pillars article,
+html[data-theme="dark"] body.fas-christmas-season .missionGrid > div,
+html[data-theme="dark"] body.fas-christmas-season .eventCard,
+html[data-theme="dark"] body.fas-christmas-season .storyCard,
+html[data-theme="dark"] body.fas-christmas-season .blogCard,
+html[data-theme="dark"] body.fas-christmas-season .heroNext {
+  background: linear-gradient(145deg, #1c2c23, #17251d) !important;
+  border-color: rgba(206,176,119,.34) !important;
+}
+html[data-theme="dark"] body.fas-christmas-season .pillars h3,
+html[data-theme="dark"] body.fas-christmas-season .missionGrid h3,
+html[data-theme="dark"] body.fas-christmas-season .eventCard h3,
+html[data-theme="dark"] body.fas-christmas-season .storyCard p,
+html[data-theme="dark"] body.fas-christmas-season .blogCard h3,
+html[data-theme="dark"] body.fas-christmas-season .blogCard p,
+html[data-theme="dark"] body.fas-christmas-season .section h2,
+html[data-theme="dark"] body.fas-christmas-season .section p,
+html[data-theme="dark"] body.fas-christmas-season .lead {
+  color: #f0eee6 !important;
+}
+html[data-theme="dark"] body.fas-christmas-season .heroNext p {
+  color: #e6e2d8 !important;
+  -webkit-text-fill-color: #e6e2d8 !important;
+}
+
+/* New Year: midnight navy, soft silver and champagne highlights. */
+body.fas-newyear-season {
+  --black: #172238;
+  --charcoal: #25344d;
+  --red: #a88b58;
+  --red-soft: #d8c69f;
+  --ink: #202a3a;
+  --muted: #5d6878;
+  --ivory: #f4f5f7;
+  --line: #d9dee7;
+  --soft: #f1f3f7;
+  background: #f5f6f8 !important;
+}
+body.fas-newyear-season .site {
+  background: radial-gradient(ellipse at 50% 0%, rgba(180,158,112,.09), transparent 34%), #f5f6f8;
+}
+body.fas-newyear-season .navbar {
+  background: rgba(14,25,44,.98) !important;
+  color: #f5f4ef;
+  border-bottom: 1px solid rgba(211,192,151,.4) !important;
+}
+body.fas-newyear-season .navbar nav,
+body.fas-newyear-season .navbar nav a,
+body.fas-newyear-season .menuBtn,
+body.fas-newyear-season .themeToggle { color: #f2f1ed !important; }
+body.fas-newyear-season .section,
+body.fas-newyear-season .softSection,
+body.fas-newyear-season .eventsSection { background-color: #f0f2f6 !important; }
+body.fas-newyear-season .darkSection,
+body.fas-newyear-season .supportSection {
+  background: linear-gradient(135deg, #101d34, #1d2c47) !important;
+}
+body.fas-newyear-season .pillars article,
+body.fas-newyear-season .missionGrid > div,
+body.fas-newyear-season .eventCard,
+body.fas-newyear-season .storyCard,
+body.fas-newyear-season .blogCard,
+body.fas-newyear-season .heroNext,
+body.fas-newyear-season .devotionalHomeCard {
+  background: linear-gradient(145deg, #fff, #f0f2f6) !important;
+  border-color: rgba(160,145,111,.42) !important;
+  box-shadow: 0 12px 34px rgba(24,38,60,.075);
+}
+body.fas-newyear-season .section h2,
+body.fas-newyear-season .section p,
+body.fas-newyear-season .lead,
+body.fas-newyear-season .eventCard h3,
+body.fas-newyear-season .storyCard p,
+body.fas-newyear-season .heroNext p {
+  color: #263247 !important;
+  -webkit-text-fill-color: #263247 !important;
+}
+body.fas-newyear-season .eyebrow,
+body.fas-newyear-season .sectionLabel,
+body.fas-newyear-season .eventType { color: #987c4d !important; }
+body.fas-newyear-season .navCta,
+body.fas-newyear-season .primaryBtn {
+  background: linear-gradient(135deg, #cbb98e, #a58c5a) !important;
+  color: #172238 !important;
+  border: 1px solid #e0d2b0 !important;
+}
+body.fas-newyear-season footer {
+  background: #101d34 !important;
+  border-color: rgba(211,192,151,.35) !important;
+}
+body.fas-newyear-season footer p,
+body.fas-newyear-season footer strong,
+body.fas-newyear-season footer div:last-child { color: #e9e5da !important; }
+body.fas-newyear-season .fasChristmasWelcome {
+  background: linear-gradient(90deg, #101d34, #263956 50%, #101d34);
+}
+body.fas-newyear-season .fasChristmasWelcome strong::after {
+  content: " · A NEW YEAR IN HIS GRACE";
+}
+body.fas-newyear-season .fasChristmasWelcome strong {
+  font-size: 0;
+}
+body.fas-newyear-season .fasChristmasWelcome strong::after {
+  font-size: 14px;
+}
+body.fas-newyear-season .site[data-page="home"] #top > .hero {
+  background:
+    radial-gradient(ellipse at 78% 20%, rgba(221,202,159,.18), transparent 26%),
+    linear-gradient(125deg, #101d34, #23344e) !important;
+}
+body.fas-newyear-season .site[data-page="home"] .hero h1,
+body.fas-newyear-season .site[data-page="home"] .hero h1 em,
+body.fas-newyear-season .site[data-page="home"] .heroCopy .eyebrow,
+body.fas-newyear-season .site[data-page="home"] .hero p,
+body.fas-newyear-season .site[data-page="home"] .heroMeta {
+  color: #f5f2e9 !important;
+}
+body.fas-newyear-season .fasChristmasMessage > span::after {
+  content: " · A NEW YEAR IN HIS GRACE";
+}
+html[data-theme="dark"] body.fas-newyear-season .site,
+html[data-theme="dark"] body.fas-newyear-season .section,
+html[data-theme="dark"] body.fas-newyear-season .softSection,
+html[data-theme="dark"] body.fas-newyear-season .eventsSection {
+  background: #111a29 !important;
+}
+html[data-theme="dark"] body.fas-newyear-season .pillars article,
+html[data-theme="dark"] body.fas-newyear-season .missionGrid > div,
+html[data-theme="dark"] body.fas-newyear-season .eventCard,
+html[data-theme="dark"] body.fas-newyear-season .storyCard,
+html[data-theme="dark"] body.fas-newyear-season .blogCard,
+html[data-theme="dark"] body.fas-newyear-season .heroNext {
+  background: #1b2940 !important;
+  border-color: rgba(211,192,151,.34) !important;
+}
+html[data-theme="dark"] body.fas-newyear-season .section h2,
+html[data-theme="dark"] body.fas-newyear-season .section p,
+html[data-theme="dark"] body.fas-newyear-season .lead,
+html[data-theme="dark"] body.fas-newyear-season .eventCard h3,
+html[data-theme="dark"] body.fas-newyear-season .storyCard p,
+html[data-theme="dark"] body.fas-newyear-season .heroNext p {
+  color: #f1f1ed !important;
+  -webkit-text-fill-color: #f1f1ed !important;
+}
+
+/* Do not run two competing festive atmospheres simultaneously. */
+body.fas-newyear-season::after { opacity: .12; }
+body.fas-newyear-season .fasFallingStar { animation-duration: 11s; }
+@media (prefers-reduced-motion: reduce) {
+  body.fas-newyear-season::after { animation: none !important; }
+}
+
