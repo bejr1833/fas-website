@@ -293,12 +293,12 @@ body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta {
   position: absolute;
   z-index: 4;
   top: 8px;
-  left: -210px;
-  width: clamp(116px, 16vw, 190px);
+  left: -450px;
+  width: clamp(260px, 34vw, 420px);
   height: auto;
   pointer-events: none;
   filter: drop-shadow(0 7px 12px rgba(0, 18, 12, .28));
-  animation: fasSantaJourney 19s linear infinite;
+  animation: fasSantaJourney 24s linear infinite;
 }
 body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta svg {
   display: block;
@@ -308,7 +308,7 @@ body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta svg {
 }
 body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
   transform-box: view-box;
-  transform-origin: 178px 61px;
+  transform-origin: 207px 43px;
   animation: fasSantaWaveHello 1.35s ease-in-out infinite;
 }
 @keyframes fasSantaJourney {
@@ -318,7 +318,7 @@ body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
   46% { transform: translate3d(50vw, -6px, 0) rotate(1deg); }
   64% { transform: translate3d(70vw, 1px, 0) rotate(-1deg); }
   82% { transform: translate3d(90vw, -5px, 0) rotate(1deg); }
-  100% { transform: translate3d(calc(100vw + 230px), 0, 0) rotate(-1deg); }
+  100% { transform: translate3d(calc(100vw + 460px), 0, 0) rotate(-1deg); }
 }
 @keyframes fasSantaWaveHello {
   0%, 100% { transform: rotate(-8deg); }
@@ -328,8 +328,8 @@ body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
 @media (max-width: 700px) {
   body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta {
     top: 5px;
-    left: -120px;
-    width: 104px;
+    left: -280px;
+    width: 260px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
