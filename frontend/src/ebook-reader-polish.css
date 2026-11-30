@@ -284,3 +284,84 @@ html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextEmpty p {
   mix-blend-mode: normal !important;
   filter: none !important;
 }
+
+
+/* FAS Christmas Santa fly-by — homepage only */
+.site[data-page="home"] .hero {
+  position: relative;
+}
+body.fas-christmas-season .site[data-page="home"] .fasSantaFlight {
+  position: absolute;
+  z-index: 8;
+  top: 4px;
+  left: 0;
+  width: 100%;
+  height: 104px;
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+body.fas-christmas-season .site[data-page="home"] .fasSantaFlight svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 292px;
+  height: 102px;
+  overflow: visible;
+  filter: drop-shadow(0 5px 8px rgba(0, 20, 12, .28));
+  animation: fasSantaJourney 17s cubic-bezier(.38,.05,.62,.95) 1.2s infinite;
+  will-change: transform;
+}
+body.fas-christmas-season .site[data-page="home"] .fasSantaClouds {
+  animation: fasSantaCloudDrift 2.8s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+body.fas-christmas-season .site[data-page="home"] .fasSantaSleigh {
+  animation: fasSantaSleighBob 1.8s ease-in-out infinite;
+  transform-origin: 155px 55px;
+}
+@keyframes fasSantaJourney {
+  0% { transform: translate3d(-330px, 10px, 0) scale(.88); }
+  8% { transform: translate3d(-230px, 2px, 0) scale(.94); }
+  48% { transform: translate3d(calc(50vw - 145px), 12px, 0) scale(1); }
+  92% { transform: translate3d(calc(100vw + 35px), 1px, 0) scale(.94); }
+  100% { transform: translate3d(calc(100vw + 340px), 9px, 0) scale(.88); }
+}
+@keyframes fasSantaSleighBob {
+  from { transform: translateY(-2px) rotate(-1deg); }
+  to { transform: translateY(3px) rotate(1deg); }
+}
+@keyframes fasSantaCloudDrift {
+  from { transform: translateX(-3px); opacity: .72; }
+  to { transform: translateX(5px); opacity: 1; }
+}
+@media (max-width: 700px) {
+  body.fas-christmas-season .site[data-page="home"] .fasSantaFlight {
+    top: 0;
+    height: 76px;
+  }
+  body.fas-christmas-season .site[data-page="home"] .fasSantaFlight svg {
+    width: 218px;
+    height: 76px;
+  }
+  body.fas-christmas-season .site[data-page="home"] .fasSantaFlight {
+    overflow: hidden;
+  }
+  @keyframes fasSantaJourney {
+    0% { transform: translate3d(-250px, 3px, 0) scale(.72); }
+    8% { transform: translate3d(-175px, 0, 0) scale(.76); }
+    48% { transform: translate3d(calc(50vw - 109px), 7px, 0) scale(.78); }
+    92% { transform: translate3d(calc(100vw + 20px), 1px, 0) scale(.74); }
+    100% { transform: translate3d(calc(100vw + 260px), 4px, 0) scale(.72); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.fas-christmas-season .site[data-page="home"] .fasSantaFlight svg,
+  body.fas-christmas-season .site[data-page="home"] .fasSantaClouds,
+  body.fas-christmas-season .site[data-page="home"] .fasSantaSleigh {
+    animation: none !important;
+  }
+  body.fas-christmas-season .site[data-page="home"] .fasSantaFlight svg {
+    transform: translate3d(12px, 3px, 0) scale(.8);
+  }
+}
