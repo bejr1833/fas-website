@@ -11,9 +11,32 @@
               window.matchMedia &&
               window.matchMedia("(prefers-color-scheme: dark)").matches);
           document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+
+          // Paint the seasonal homepage background before CSS/React load,
+          // preventing a white flash on first navigation or refresh.
+          var now = new Date();
+          var year = now.getFullYear();
+          var christmasStart = new Date(year, 10, 25);
+          var christmasEnd = new Date(year, 11, 26);
+          var newYearStart = new Date(year, 11, 26);
+          var newYearEnd = new Date(year + 1, 0, 2);
+          var isHome = (window.location.pathname.replace(/\\/+$/, "") || "/") === "/";
+          var isSeasonal = isHome &&
+            ((now >= christmasStart && now < christmasEnd) ||
+             (now >= newYearStart && now < newYearEnd));
+          if (isSeasonal) {
+            document.documentElement.setAttribute("data-fas-seasonal-home", "true");
+          }
         } catch (error) {}
       })();
     </script>
+    <style>
+      html[data-fas-seasonal-home="true"],
+      html[data-fas-seasonal-home="true"] body,
+      html[data-fas-seasonal-home="true"] #root {
+        background: #003b2b !important;
+      }
+    </style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#111112" />
     <meta name="color-scheme" content="light dark" />
