@@ -25055,3 +25055,170 @@ body.fas-christmas-season .site[data-page="home"] > .latestBlogStrip {
     border: 1px solid #c9b98f !important;
   }
 }
+
+
+/* HOME DASHBOARD ACCESSIBILITY — explicit contrast for both theme modes.
+   Keep seasonal artwork/backgrounds, but never let decorative theme rules
+   fade functional labels, copy, counters, or controls. */
+.site[data-page="home"] .heroNext,
+.site[data-page="home"] .homepageSlideshow {
+  color: #263128;
+}
+.site[data-page="home"] .heroNext .heroNextLabel,
+.site[data-page="home"] .heroNext .heroNextType,
+.site[data-page="home"] .heroNext .heroNextDate,
+.site[data-page="home"] .heroNext .heroNextWeekday,
+.site[data-page="home"] .heroNext .heroNextTime,
+.site[data-page="home"] .heroNext .heroEventStatus,
+.site[data-page="home"] .heroNext .heroEventStatusLabel,
+.site[data-page="home"] .heroNext .heroEventStatusDetail,
+.site[data-page="home"] .heroNext .heroNextContent,
+.site[data-page="home"] .heroNext .heroNextEmpty,
+.site[data-page="home"] .heroNext .heroNextEmpty p,
+.site[data-page="home"] .heroNext .heroNextContent p,
+.site[data-page="home"] .heroNext .heroNextContent h2,
+.site[data-page="home"] .heroNext .heroNextSpeaker,
+.site[data-page="home"] .heroNext .heroNextTime {
+  opacity: 1 !important;
+  text-shadow: none;
+}
+.site[data-page="home"] .heroNext .heroNextType {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 6px 12px !important;
+  border: 1px solid #c9ad72 !important;
+  border-radius: 999px !important;
+  background: #f7edda !important;
+  color: #493719 !important;
+  -webkit-text-fill-color: #493719 !important;
+  font-weight: 800 !important;
+  letter-spacing: .13em;
+}
+.site[data-page="home"] .heroNext .heroNextLabel {
+  color: #4b381b !important;
+  -webkit-text-fill-color: #4b381b !important;
+  font-weight: 800;
+}
+.site[data-page="home"] .heroNext .heroNextEmpty h2,
+.site[data-page="home"] .heroNext .heroNextContent h2 {
+  color: #252a23 !important;
+  -webkit-text-fill-color: #252a23 !important;
+}
+.site[data-page="home"] .heroNext .heroNextEmpty p,
+.site[data-page="home"] .heroNext .heroNextContent p {
+  color: #41483f !important;
+  -webkit-text-fill-color: #41483f !important;
+}
+.site[data-page="home"] .heroNext .heroNextDot,
+.site[data-page="home"] .heroNext .heroEventStatusDot {
+  flex: 0 0 auto;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .heroNext svg,
+.site[data-page="home"] .homepageSlideshow svg {
+  opacity: 1 !important;
+  visibility: visible !important;
+  stroke: currentColor;
+}
+.site[data-page="home"] .heroNext .heroNextLink {
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+  background: #173d2c !important;
+  border: 1px solid #c9ad72 !important;
+}
+.site[data-page="home"] .heroNext .heroNextLink--ended {
+  color: #493719 !important;
+  -webkit-text-fill-color: #493719 !important;
+  background: #f7edda !important;
+}
+
+/* Highlights header and slide navigation use solid, legible surfaces. */
+.site[data-page="home"] .homepageSlideshow .sectionLabel {
+  color: #f0d69e !important;
+  -webkit-text-fill-color: #f0d69e !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2,
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2 em {
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2 em {
+  color: #e0bd78 !important;
+  -webkit-text-fill-color: #e0bd78 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowCounter {
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+  background: #183a2b !important;
+  border: 1px solid #b99a5c !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideOverlay {
+  color: #fffaf0 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideOverlay h3 {
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.55);
+}
+.site[data-page="home"] .homepageSlideshow .slideOverlay p {
+  color: #f4eee2 !important;
+  -webkit-text-fill-color: #f4eee2 !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 8px rgba(0,0,0,.75);
+}
+.site[data-page="home"] .homepageSlideshow .slideCategory {
+  color: #f7e8c5 !important;
+  -webkit-text-fill-color: #f7e8c5 !important;
+  background: rgba(20,24,20,.88) !important;
+  border: 1px solid rgba(220,190,129,.55) !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideArrow {
+  display: grid;
+  place-items: center;
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+  background: rgba(13,18,15,.88) !important;
+  border: 1px solid rgba(245,235,215,.42) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideArrow svg {
+  color: #fffaf0 !important;
+  stroke: #fffaf0 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideDots button {
+  border: 1px solid #fffaf0 !important;
+  opacity: .9 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideDots button.active {
+  background: #e0bd78 !important;
+  border-color: #e0bd78 !important;
+  opacity: 1 !important;
+}
+
+/* Dark mode: ivory type on dark panels, but preserve the light gathering card. */
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextLabel {
+  color: #493719 !important;
+  -webkit-text-fill-color: #493719 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextType {
+  color: #f4dfaa !important;
+  -webkit-text-fill-color: #f4dfaa !important;
+  background: #302a20 !important;
+  border-color: #8c7547 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextEmpty h2,
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextContent h2 {
+  color: #252a23 !important;
+  -webkit-text-fill-color: #252a23 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextEmpty p,
+html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextContent p {
+  color: #41483f !important;
+  -webkit-text-fill-color: #41483f !important;
+}
