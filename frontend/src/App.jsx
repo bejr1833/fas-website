@@ -1791,13 +1791,13 @@ function MediaPage({ data, darkMode, toggleDarkMode }) {
 }
 
 function App() {
-  // Seasonal themes: Christmas (Dec 1–25), New Year (Dec 26–Jan 1),
+  // Seasonal themes: Christmas (Nov 30–Dec 25), New Year (Dec 26–Jan 1),
   // then automatically restore the original FAS theme from Jan 2.
   useEffect(() => {
     const updateSeasonTheme = () => {
       const now = new Date();
       const year = now.getFullYear();
-      const christmasStart = new Date(year, 11, 1);
+      const christmasStart = new Date(year, 10, 30);
       const christmasEnd = new Date(year, 11, 26);
       const newYearStart = new Date(year, 11, 26);
       const newYearEnd = new Date(year + 1, 0, 2);
