@@ -5442,14 +5442,21 @@ function App() {
               <g className="fasSantaSleigh">
                 <path d="M116 65h82l-10 16h-58c-10 0-16-6-14-16Z" fill="#9B2834" stroke="#E7C77F" strokeWidth="3"/>
                 <path d="M119 82c12 12 57 13 76-1" fill="none" stroke="#E7C77F" strokeWidth="4" strokeLinecap="round"/>
-                <path d="M132 62c-3-17 8-27 23-27 10 0 18 5 20 13l-8 15Z" fill="#B72D3A"/>
-                <circle cx="155" cy="39" r="11" fill="#F1C7A4"/>
-                <path d="M143 35c1-14 20-19 30-7l-2 7Z" fill="#B72D3A"/>
-                <path d="M143 29c-3-7 4-13 12-11 6-7 17-2 17 5l-7 5Z" fill="#F5F1E8"/>
-                <circle cx="173" cy="24" r="5" fill="#F5F1E8"/>
-                <path d="M171 51c12-5 23-1 28 9l-8 8h-26Z" fill="#D4AF63"/>
-                <path d="M178 54c10-8 20-7 26 0" fill="none" stroke="#F5F1E8" strokeWidth="3" strokeLinecap="round"/>
-                <circle cx="187" cy="68" r="3" fill="#F5F1E8"/>
+                <path d="M130 66c-2-20 10-31 27-31 12 0 21 7 24 17l-7 17Z" fill="#B72D3A"/>
+                <path d="M139 48c-3-8 2-17 11-20 11-4 23 3 24 14-6-4-12-5-17-2-5 4-10 7-18 8Z" fill="#F1C7A4"/>
+                <path d="M146 43c4 2 7 2 10 0m8 0 3 1" fill="none" stroke="#5A3828" strokeWidth="1.7" strokeLinecap="round"/>
+                <path d="M151 49c4 4 9 4 13 0" fill="none" stroke="#fff8ed" strokeWidth="3" strokeLinecap="round"/>
+                <path d="M137 31c-2-10 6-18 17-18 9 0 17 5 19 14l-8 5c-7-5-17-4-28-1Z" fill="#B72D3A"/>
+                <path d="M136 26c-4-6 1-12 8-12 4-8 17-7 20 1 7-1 12 5 9 11l-8 2c-8-5-19-5-29-2Z" fill="#F5F1E8"/>
+                <circle cx="176" cy="17" r="5" fill="#F5F1E8"/>
+                <path d="M171 53c12-5 24-1 30 9l-8 8h-27Z" fill="#D4AF63"/>
+                <path d="M179 55c10-8 20-7 26 0" fill="none" stroke="#F5F1E8" strokeWidth="3" strokeLinecap="round"/>
+                <circle cx="188" cy="68" r="3" fill="#F5F1E8"/>
+                <g className="fasSantaWaveArm">
+                  <path d="M168 51c5-8 9-14 13-21l8 4-9 25Z" fill="#B72D3A" stroke="#E7C77F" strokeWidth="1.5" strokeLinejoin="round"/>
+                  <path d="M179 33c-3-5-2-10 1-12l3 7 1-12c0-3 4-3 4 0l1 10 3-8c1-3 5-1 4 2l-2 9 5-5c2-2 5 1 3 4l-7 11c-3 5-10 5-16-1Z" fill="#F1C7A4" stroke="#C98E73" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>
+                  <path d="m183 32 1-5m5 5 1-5m4 6 2-4" fill="none" stroke="#D99F84" strokeWidth="1" strokeLinecap="round"/>
+                </g>
               </g>
               <g fill="#E7C77F">
                 <path d="m224 25 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
