@@ -25455,3 +25455,80 @@ html[data-theme="dark"] .site[data-page="home"] footer * {
   color: #f5f0e5 !important;
   -webkit-text-fill-color: #f5f0e5 !important;
 }
+
+
+/* MOBILE MENU FINAL POLISH — explicitly colour text AND SVG strokes.
+   The previous generic theme selectors were winning over the CTA's inherited
+   text colour, leaving dark lettering on an evergreen button. */
+@media (max-width: 850px) {
+  html body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink,
+  html[data-theme="light"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+    min-height: 64px !important;
+    padding: 18px 22px !important;
+    margin: 8px 0 0 !important;
+    border: 1px solid #c9ad72 !important;
+    border-radius: 18px !important;
+    background: linear-gradient(120deg,#07533d 0%,#003e2d 100%) !important;
+    color: #fffaf0 !important;
+    -webkit-text-fill-color: #fffaf0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    box-shadow: 0 8px 20px rgba(0,45,31,.18), inset 0 1px 0 rgba(255,255,255,.12) !important;
+  }
+  html body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink span,
+  html[data-theme="light"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink span,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink span {
+    color: #fffaf0 !important;
+    -webkit-text-fill-color: #fffaf0 !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: .13em !important;
+    text-transform: uppercase !important;
+    opacity: 1 !important;
+  }
+  html body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink svg,
+  html[data-theme="light"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink svg,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink svg {
+    color: #fffaf0 !important;
+    stroke: #fffaf0 !important;
+    fill: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    flex: 0 0 auto !important;
+  }
+  html body .site[data-page="home"] .navbar .menuBtn,
+  html[data-theme="light"] body .site[data-page="home"] .navbar .menuBtn,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar .menuBtn {
+    display: grid !important;
+    place-items: center !important;
+    background: #fffefa !important;
+    color: #123b2b !important;
+    -webkit-text-fill-color: #123b2b !important;
+    border: 1px solid #c9ad72 !important;
+    box-shadow: 0 5px 16px rgba(0,0,0,.16) !important;
+    opacity: 1 !important;
+  }
+  html body .site[data-page="home"] .navbar .menuBtn svg,
+  html[data-theme="light"] body .site[data-page="home"] .navbar .menuBtn svg,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar .menuBtn svg,
+  html body .site[data-page="home"] .navbar .menuBtn svg *,
+  html[data-theme="light"] body .site[data-page="home"] .navbar .menuBtn svg *,
+  html[data-theme="dark"] body .site[data-page="home"] .navbar .menuBtn svg * {
+    color: #123b2b !important;
+    stroke: #123b2b !important;
+    fill: none !important;
+    stroke-width: 2.4 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  html body .site[data-page="home"] .navbar nav.mobileOpen a.mobileConnectLink:focus-visible,
+  html body .site[data-page="home"] .navbar .menuBtn:focus-visible {
+    outline: 3px solid #d8b96f !important;
+    outline-offset: 3px !important;
+  }
+}
