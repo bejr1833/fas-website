@@ -230,3 +230,57 @@ html[data-theme] body #root .site[data-page="home"] .hero.hero .heroNext.heroNex
   color: #123b2b !important;
   stroke: #123b2b !important;
 }
+
+
+/* FAS HOMEPAGE CANVAS + GATHERING LABEL FINAL FIX
+   Keep the entire browser canvas evergreen in both themes (including desktop
+   side gutters), and remove inherited highlight backgrounds from the label. */
+html:has(#root .site[data-page="home"]),
+body:has(#root .site[data-page="home"]),
+body:has(#root .site[data-page="home"]) #root {
+  background: #082b1e !important;
+  background-color: #082b1e !important;
+}
+body:has(#root .site[data-page="home"]) #root {
+  width: 100% !important;
+  min-height: 100vh !important;
+}
+body:has(#root .site[data-page="home"]) #root > .site[data-page="home"] {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  background: #082b1e !important;
+  background-color: #082b1e !important;
+}
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextTop,
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextLabel {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextLabel {
+  display: inline-block !important;
+  color: #f2d99e !important;
+  -webkit-text-fill-color: #f2d99e !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,.25) !important;
+  padding: 0 !important;
+}
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextEmpty {
+  background: transparent !important;
+  background-color: transparent !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextEmpty h2,
+html[data-theme] body #root .site[data-page="home"] .heroNext .heroNextEmpty p {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}
