@@ -25657,3 +25657,108 @@ html[data-theme="dark"] .site[data-page="home"] .fasImpactSection * {
     background: rgba(255,248,233,.025) !important;
   }
 }
+
+
+/* UPCOMING GATHERING — single evergreen treatment in BOTH themes.
+   Scope every text/icon child explicitly so legacy theme variables cannot
+   leave dark text on green or switch the card back to ivory. */
+html body .site[data-page="home"] .heroNext,
+html[data-theme="light"] body .site[data-page="home"] .heroNext,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(213,181,111,.13), transparent 34%),
+    linear-gradient(145deg,#10432f 0%,#073523 58%,#0b2d20 100%) !important;
+  color: #fff8e9 !important;
+  border: 1px solid rgba(215,185,119,.68) !important;
+  border-top: 3px solid #d8b66f !important;
+  box-shadow: 0 18px 42px rgba(0,25,16,.24), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextTop,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextTop,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextTop {
+  border-bottom-color: rgba(245,239,222,.24) !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextLabel,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextLabel,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextLabel {
+  color: #f2d99e !important;
+  -webkit-text-fill-color: #f2d99e !important;
+  opacity: 1 !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextDate,
+html body .site[data-page="home"] .heroNext .heroNextDate *,
+html body .site[data-page="home"] .heroNext .heroNextContent,
+html body .site[data-page="home"] .heroNext .heroNextContent *,
+html body .site[data-page="home"] .heroNext .heroNextEmpty,
+html body .site[data-page="home"] .heroNext .heroNextEmpty *,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextDate *,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextContent *,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextEmpty *,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextDate *,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextContent *,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextEmpty * {
+  color: #fff8e9 !important;
+  -webkit-text-fill-color: #fff8e9 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: none !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextDate span,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextDate span,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextDate span {
+  color: #e7c77f !important;
+  -webkit-text-fill-color: #e7c77f !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextEmpty h2,
+html body .site[data-page="home"] .heroNext .heroNextContent h2,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextEmpty h2,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextContent h2,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextEmpty h2,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextContent h2 {
+  color: #fff8e9 !important;
+  -webkit-text-fill-color: #fff8e9 !important;
+  font-weight: 600 !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextEmpty p,
+html body .site[data-page="home"] .heroNext .heroNextContent p,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextEmpty p,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextContent p,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextEmpty p,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextContent p {
+  color: #e5ecdf !important;
+  -webkit-text-fill-color: #e5ecdf !important;
+  opacity: 1 !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextType,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextType,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextType {
+  background: rgba(232,204,145,.13) !important;
+  border: 1px solid rgba(232,204,145,.62) !important;
+  color: #f5dfad !important;
+  -webkit-text-fill-color: #f5dfad !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextLink,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextLink,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextLink {
+  background: #e5c47f !important;
+  border: 1px solid #f2d99e !important;
+  color: #123b2b !important;
+  -webkit-text-fill-color: #123b2b !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextLink svg,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextLink svg,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextLink svg {
+  color: #123b2b !important;
+  stroke: #123b2b !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextWatermark,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextWatermark,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextWatermark {
+  color: rgba(255,248,233,.07) !important;
+  -webkit-text-fill-color: rgba(255,248,233,.07) !important;
+}
+html body .site[data-page="home"] .heroNext .heroNextEmpty::before,
+html[data-theme="light"] body .site[data-page="home"] .heroNext .heroNextEmpty::before,
+html[data-theme="dark"] body .site[data-page="home"] .heroNext .heroNextEmpty::before {
+  background: #d8b66f !important;
+}
