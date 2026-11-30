@@ -23648,3 +23648,152 @@ html[data-theme="dark"] .homeDevotionalLink {
   }
 }
 
+/* =========================================================
+   FAS CHRISTMAS SEASON — CHRIST-CENTRED EDITORIAL THEME
+   Automatically active Nov 25–Jan 2 via body class.
+   ========================================================= */
+body.fas-christmas-season {
+  --red: #7b303a;
+  --red-soft: #d9b6a6;
+  --line: #e3d8c5;
+  --soft: #f7f4ec;
+  background: #fbfaf6;
+}
+
+/* Quiet snowfall: two light layers, fixed and pointer-transparent. */
+body.fas-christmas-season::after {
+  content: "";
+  position: fixed;
+  inset: -12vh 0 0;
+  z-index: 30;
+  pointer-events: none;
+  opacity: .22;
+  background-image:
+    radial-gradient(2px 2px at 18px 34px, rgba(255,255,255,.95) 98%, transparent),
+    radial-gradient(1.5px 1.5px at 76px 118px, rgba(255,255,255,.9) 98%, transparent),
+    radial-gradient(2px 2px at 148px 62px, rgba(255,255,255,.9) 98%, transparent),
+    radial-gradient(1px 1px at 210px 170px, rgba(255,255,255,.85) 98%, transparent);
+  background-size: 260px 220px;
+  animation: fasChristmasSnow 22s linear infinite;
+}
+@keyframes fasChristmasSnow {
+  from { background-position: 0 -220px; }
+  to { background-position: 70px 440px; }
+}
+
+/* A delicate string of warm lights beneath the navigation. */
+body.fas-christmas-season .navbar {
+  border-bottom-color: rgba(157,126,76,.30);
+  box-shadow: 0 5px 22px rgba(38,48,37,.045);
+}
+body.fas-christmas-season .navbar::after {
+  content: "";
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  bottom: -2px;
+  height: 5px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, #c99b50 0 2px, transparent 2.8px) 0 0 / 54px 5px repeat-x;
+  opacity: .78;
+  animation: fasChristmasLights 3.6s ease-in-out infinite alternate;
+}
+@keyframes fasChristmasLights {
+  0%, 100% { opacity: .45; filter: brightness(.9); }
+  50% { opacity: .95; filter: brightness(1.25); }
+}
+
+/* Festive palette accents, keeping the original layout and typography. */
+body.fas-christmas-season .eyebrow,
+body.fas-christmas-season .sectionLabel,
+body.fas-christmas-season .eventType {
+  color: #7b303a;
+}
+body.fas-christmas-season .primaryBtn,
+body.fas-christmas-season .navCta {
+  background: linear-gradient(135deg, #183d30, #10291f);
+  border: 1px solid rgba(190,157,96,.55);
+  box-shadow: 0 8px 22px rgba(16,41,31,.16);
+}
+body.fas-christmas-season .primaryBtn:hover,
+body.fas-christmas-season .navCta:hover {
+  background: linear-gradient(135deg, #24523f, #183d30);
+}
+body.fas-christmas-season .eventCard,
+body.fas-christmas-season .storyCard,
+body.fas-christmas-season .pillars article,
+body.fas-christmas-season .missionGrid > div,
+body.fas-christmas-season .homeDevotionalLink {
+  border-color: rgba(158,127,75,.32);
+}
+body.fas-christmas-season .heroNext {
+  border-color: rgba(158,127,75,.38);
+  border-top-color: #7b303a;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(195,164,105,.18), transparent 35%),
+    linear-gradient(145deg, #fffefa 0%, #f0f3ec 100%);
+}
+body.fas-christmas-season .devotionalHomeCard {
+  border-color: rgba(198,166,105,.58);
+  border-top-color: #7b303a;
+}
+body.fas-christmas-season .fasChristmasWelcome {
+  display: flex;
+}
+
+/* Christmas welcome strip: editorial, quiet and centred on Christ. */
+.fasChristmasWelcome {
+  display: none;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 10px 18px;
+  color: #f6f1e6;
+  background: linear-gradient(90deg, #10291f, #1b4031 48%, #10291f);
+  border-bottom: 1px solid rgba(202,171,112,.45);
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: .17em;
+}
+.fasChristmasWelcome strong {
+  color: #e5c98e;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: .015em;
+}
+.fasChristmasWelcomeOrnament {
+  color: #d7b873;
+  font-size: 13px;
+  animation: fasChristmasSparkle 2.8s ease-in-out infinite;
+}
+.fasChristmasWelcomeOrnament:last-child { animation-delay: 1.4s; }
+@keyframes fasChristmasSparkle {
+  0%, 100% { opacity: .45; transform: scale(.85) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.18) rotate(35deg); }
+}
+
+/* A gentle festive lift on hover, without excessive movement. */
+@media (hover: hover) and (pointer: fine) {
+  body.fas-christmas-season .eventCard:hover,
+  body.fas-christmas-season .storyCard:hover,
+  body.fas-christmas-season .pillars article:hover {
+    border-color: rgba(123,48,58,.48);
+    box-shadow: 0 16px 38px rgba(28,48,36,.10);
+  }
+}
+@media (max-width: 640px) {
+  .fasChristmasWelcome { gap: 7px; flex-wrap: wrap; font-size: 8px; }
+  .fasChristmasWelcome strong { font-size: 12px; }
+  body.fas-christmas-season::after { opacity: .15; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.fas-christmas-season::after,
+  body.fas-christmas-season .navbar::after,
+  .fasChristmasWelcomeOrnament {
+    animation: none !important;
+  }
+}
+
