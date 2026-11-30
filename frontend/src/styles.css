@@ -25313,3 +25313,145 @@ html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextContent p {
     height: 48px !important;
   }
 }
+
+
+/* HOMEPAGE THEME LOCK
+   The homepage is intentionally art-directed with an evergreen canvas,
+   ivory content cards and champagne accents. Keep that exact palette when
+   the visitor toggles the site-wide light/dark preference; inner pages still
+   follow the selected theme. */
+html[data-theme="dark"] .site[data-page="home"] {
+  color-scheme: light !important;
+  --page-bg: #0b241a;
+  --surface: #fffefa;
+  --surface-soft: #f5f1e8;
+  --surface-raised: #fffefa;
+  --text-primary: #252a23;
+  --text-secondary: #62665e;
+  --border-color: rgba(163,137,87,.35);
+  --nav-bg: rgba(7,31,22,.97);
+}
+html[data-theme="dark"] .site[data-page="home"] {
+  background: #0b241a !important;
+  color: #252a23 !important;
+  color-scheme: light !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar {
+  background: rgba(7,31,22,.97) !important;
+  border-bottom-color: rgba(205,177,120,.34) !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar nav a {
+  color: #f5f0e5 !important;
+  -webkit-text-fill-color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar .themeToggle {
+  background: #173d2c !important;
+  border-color: #c9ad72 !important;
+  color: #f7e8c5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar .themeToggle svg {
+  color: #f7e8c5 !important;
+  stroke: #f7e8c5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar .navCta {
+  background: linear-gradient(120deg,#f0d69e,#c9a969) !important;
+  color: #102d20 !important;
+  -webkit-text-fill-color: #102d20 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar nav.mobileOpen {
+  background: #fffefa !important;
+  border-color: #d8d0bd !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar nav.mobileOpen a {
+  color: #202820 !important;
+  -webkit-text-fill-color: #202820 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .navbar nav.mobileOpen .mobileConnectLink {
+  background: #004b36 !important;
+  color: #fffefa !important;
+  -webkit-text-fill-color: #fffefa !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .hero {
+  background:
+    radial-gradient(ellipse at 50% 34%,rgba(190,157,91,.10),transparent 43%),
+    linear-gradient(180deg,#0d2b1f 0%,#082419 100%) !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .heroCopy,
+html[data-theme="dark"] .site[data-page="home"] .heroCopy h1,
+html[data-theme="dark"] .site[data-page="home"] .heroCopy p {
+  color: #f5f0e5 !important;
+  -webkit-text-fill-color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .section,
+html[data-theme="dark"] .site[data-page="home"] .introSection,
+html[data-theme="dark"] .site[data-page="home"] .gallerySection,
+html[data-theme="dark"] .site[data-page="home"] .sermonSection,
+html[data-theme="dark"] .site[data-page="home"] .ebookSection,
+html[data-theme="dark"] .site[data-page="home"] .fasImpactSection {
+  background: #f5f1e8 !important;
+  color: #252a23 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .softSection,
+html[data-theme="dark"] .site[data-page="home"] .storiesSection,
+html[data-theme="dark"] .site[data-page="home"] .eventsSection,
+html[data-theme="dark"] .site[data-page="home"] .videoSection,
+html[data-theme="dark"] .site[data-page="home"] .blogSection {
+  background: #f5f1e8 !important;
+  color: #252a23 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .section h1,
+html[data-theme="dark"] .site[data-page="home"] .section h2,
+html[data-theme="dark"] .site[data-page="home"] .section h3,
+html[data-theme="dark"] .site[data-page="home"] .section p,
+html[data-theme="dark"] .site[data-page="home"] .section li,
+html[data-theme="dark"] .site[data-page="home"] .fasImpactSection *,
+html[data-theme="dark"] .site[data-page="home"] .blogSection *,
+html[data-theme="dark"] .site[data-page="home"] .introSection *,
+html[data-theme="dark"] .site[data-page="home"] .gallerySection * {
+  color: #252a23 !important;
+  -webkit-text-fill-color: #252a23 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .section .sectionLabel,
+html[data-theme="dark"] .site[data-page="home"] .fasImpactSection .sectionLabel {
+  color: #8b6a31 !important;
+  -webkit-text-fill-color: #8b6a31 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .heroNext {
+  background: linear-gradient(145deg,#fffefa,#f1f0e7) !important;
+  color: #252a23 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .devotionalHomeCard {
+  background:
+    radial-gradient(circle at 92% 0%,rgba(219,185,112,.16),transparent 28%),
+    linear-gradient(145deg,#102c20 0%,#0b2118 55%,#173b2a 100%) !important;
+  color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .devotionalHomeCard *,
+html[data-theme="dark"] .site[data-page="home"] .devotionalHomeCard p,
+html[data-theme="dark"] .site[data-page="home"] .devotionalHomeCard h2,
+html[data-theme="dark"] .site[data-page="home"] .devotionalHomeCard h3 {
+  color: #f5f0e5 !important;
+  -webkit-text-fill-color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .homepageSlideshow {
+  background: linear-gradient(145deg,#102d20,#0b2118 58%,#153827) !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .supportSection {
+  background: #0b241a !important;
+  color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] .supportSection h2,
+html[data-theme="dark"] .site[data-page="home"] .supportSection h3,
+html[data-theme="dark"] .site[data-page="home"] .supportSection p,
+html[data-theme="dark"] .site[data-page="home"] .supportSection .sectionLabel {
+  color: #f5f0e5 !important;
+  -webkit-text-fill-color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] footer {
+  background: #082419 !important;
+  color: #f5f0e5 !important;
+}
+html[data-theme="dark"] .site[data-page="home"] footer * {
+  color: #f5f0e5 !important;
+  -webkit-text-fill-color: #f5f0e5 !important;
+}
