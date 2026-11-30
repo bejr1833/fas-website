@@ -1801,8 +1801,9 @@ function App() {
       const christmasEnd = new Date(year, 11, 26);
       const newYearStart = new Date(year, 11, 26);
       const newYearEnd = new Date(year + 1, 0, 2);
-      const isChristmas = now >= christmasStart && now < christmasEnd;
-      const isNewYear = now >= newYearStart && now < newYearEnd;
+      const isHomePage = (window.location.pathname.replace(/\/+$/, "") || "/") === "/";
+      const isChristmas = isHomePage && now >= christmasStart && now < christmasEnd;
+      const isNewYear = isHomePage && now >= newYearStart && now < newYearEnd;
       document.body.classList.toggle("fas-christmas-season", isChristmas);
       document.body.classList.toggle("fas-newyear-season", isNewYear);
     };
