@@ -24434,3 +24434,178 @@ body.fas-newyear-season .fasFallingStar { animation-duration: 11s; }
   body.fas-newyear-season::after { animation: none !important; }
 }
 
+/* FINAL SEASONAL OVERRIDES — placed last to defeat legacy red/dark selectors.
+   The Christmas identity is evergreen + warm ivory + champagne, never burgundy. */
+body.fas-christmas-season .site,
+html[data-theme="dark"] body.fas-christmas-season .site {
+  background: #f7f6ef !important;
+}
+body.fas-christmas-season .navbar,
+html[data-theme="dark"] body.fas-christmas-season .navbar {
+  background: rgba(8,28,20,.97) !important;
+  border-bottom: 1px solid rgba(211,180,117,.38) !important;
+}
+body.fas-christmas-season .navbar nav a,
+body.fas-christmas-season .navbar .menuBtn,
+body.fas-christmas-season .navbar .themeToggle {
+  color: #f5efdf !important;
+}
+body.fas-christmas-season .navbar nav a:hover { color: #e6c98e !important; }
+body.fas-christmas-season .navCta,
+body.fas-christmas-season .primaryBtn {
+  background: linear-gradient(135deg,#e8d3a2,#bd9c60) !important;
+  border: 1px solid #ead8ad !important;
+  color: #14291f !important;
+  -webkit-text-fill-color: #14291f !important;
+}
+body.fas-christmas-season .navCta *,
+body.fas-christmas-season .primaryBtn * {
+  color: #14291f !important;
+  -webkit-text-fill-color: #14291f !important;
+}
+body.fas-christmas-season .site[data-page="home"] #top > .hero,
+html[data-theme="dark"] body.fas-christmas-season .site[data-page="home"] #top > .hero {
+  background:
+    radial-gradient(ellipse at 78% 18%, rgba(220,190,126,.20), transparent 27%),
+    radial-gradient(ellipse at 12% 90%, rgba(60,112,79,.25), transparent 42%),
+    linear-gradient(125deg,#071b13 0%,#103324 52%,#183b2b 100%) !important;
+  border: 1px solid rgba(211,180,117,.34) !important;
+}
+body.fas-christmas-season .site[data-page="home"] .hero h1,
+body.fas-christmas-season .site[data-page="home"] .hero h1 em,
+body.fas-christmas-season .site[data-page="home"] .heroCopy .eyebrow,
+body.fas-christmas-season .site[data-page="home"] .hero p,
+body.fas-christmas-season .site[data-page="home"] .heroMeta {
+  color: #f7f2e7 !important;
+  -webkit-text-fill-color: #f7f2e7 !important;
+}
+body.fas-christmas-season .site[data-page="home"] .heroCopy .eyebrow,
+body.fas-christmas-season .sectionLabel,
+body.fas-christmas-season .eyebrow,
+body.fas-christmas-season .eventType {
+  color: #a98a50 !important;
+}
+body.fas-christmas-season .site[data-page="home"] .heroNext,
+html[data-theme="dark"] body.fas-christmas-season .site[data-page="home"] .heroNext {
+  background: linear-gradient(145deg,#fffdf7,#f0eee4) !important;
+  border: 1px solid rgba(183,151,91,.55) !important;
+  border-top: 2px solid #b99b61 !important;
+  color: #252920 !important;
+}
+body.fas-christmas-season .site[data-page="home"] .heroNext *,
+body.fas-christmas-season .site[data-page="home"] .heroNext p,
+body.fas-christmas-season .site[data-page="home"] .heroNext h2 {
+  color: #252920 !important;
+  -webkit-text-fill-color: #252920 !important;
+}
+body.fas-christmas-season .section,
+body.fas-christmas-season .softSection,
+body.fas-christmas-season .eventsSection,
+html[data-theme="dark"] body.fas-christmas-season .section,
+html[data-theme="dark"] body.fas-christmas-season .softSection,
+html[data-theme="dark"] body.fas-christmas-season .eventsSection {
+  background: #f7f6ef !important;
+}
+body.fas-christmas-season .section h2,
+body.fas-christmas-season .section h3,
+body.fas-christmas-season .section p,
+body.fas-christmas-season .lead,
+body.fas-christmas-season .eventCard h3,
+body.fas-christmas-season .eventCard p,
+body.fas-christmas-season .storyCard p,
+body.fas-christmas-season .blogCard h3,
+body.fas-christmas-season .blogCard p {
+  color: #26352b !important;
+  -webkit-text-fill-color: #26352b !important;
+}
+body.fas-christmas-season .pillars article,
+body.fas-christmas-season .missionGrid > div,
+body.fas-christmas-season .eventCard,
+body.fas-christmas-season .storyCard,
+body.fas-christmas-season .blogCard,
+body.fas-christmas-season .sermonCard,
+body.fas-christmas-season .ebookCard {
+  background: linear-gradient(145deg,#fffefa,#f1f0e7) !important;
+  border: 1px solid rgba(173,147,94,.42) !important;
+  box-shadow: 0 12px 32px rgba(25,48,34,.075) !important;
+}
+body.fas-christmas-season .darkSection,
+body.fas-christmas-season .supportSection,
+body.fas-christmas-season footer {
+  background: linear-gradient(130deg,#091e16,#163728) !important;
+  color: #f5f0e4 !important;
+}
+body.fas-christmas-season footer *,
+body.fas-christmas-season .darkSection *,
+body.fas-christmas-season .supportSection * {
+  color: #f0eadb !important;
+}
+body.fas-christmas-season .fasChristmasMessage { display:flex !important; }
+body.fas-christmas-season .fasChristmasWelcome {
+  background: linear-gradient(90deg,#091e16,#214733 50%,#091e16) !important;
+}
+
+/* Premium motion details: drifting snow, warm card glints and living starlight. */
+body.fas-christmas-season::after {
+  opacity: .28 !important;
+  animation: fasChristmasSnow 18s linear infinite !important;
+}
+body.fas-christmas-season .fasChristmasStarField {
+  animation: fasChristmasStarTwinkle 4.8s ease-in-out infinite alternate !important;
+}
+@keyframes fasChristmasStarTwinkle {
+  0% { opacity: .22; filter: brightness(.8); }
+  45% { opacity: .7; filter: brightness(1.15); }
+  100% { opacity: .38; filter: brightness(1.5); }
+}
+body.fas-christmas-season .fasBethlehemStar {
+  animation: fasBethlehemGlow 3.2s ease-in-out infinite, fasStarHalo 5.5s ease-in-out infinite !important;
+}
+@keyframes fasStarHalo {
+  0%,100% { box-shadow: 0 0 10px 4px rgba(255,231,174,.7),0 0 32px 12px rgba(237,196,111,.3),0 0 90px 30px rgba(220,177,99,.12); }
+  50% { box-shadow: 0 0 15px 7px rgba(255,245,210,.95),0 0 48px 20px rgba(237,196,111,.5),0 0 115px 42px rgba(220,177,99,.22); }
+}
+body.fas-christmas-season .fasChristmasSky::before {
+  content: "";
+  position: absolute;
+  inset: -30% -15%;
+  background: linear-gradient(112deg,transparent 38%,rgba(255,239,197,.055) 49%,transparent 60%);
+  transform: translateX(-75%);
+  animation: fasChristmasAuroraSweep 13s ease-in-out infinite;
+}
+@keyframes fasChristmasAuroraSweep {
+  0%,15% { transform: translateX(-75%); opacity: 0; }
+  35% { opacity: 1; }
+  75%,100% { transform: translateX(75%); opacity: 0; }
+}
+@media (hover:hover) and (pointer:fine) {
+  body.fas-christmas-season .eventCard,
+  body.fas-christmas-season .storyCard,
+  body.fas-christmas-season .pillars article,
+  body.fas-christmas-season .missionGrid > div,
+  body.fas-christmas-season .blogCard,
+  body.fas-christmas-season .sermonCard,
+  body.fas-christmas-season .ebookCard {
+    transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease, border-color .45s ease;
+  }
+  body.fas-christmas-season .eventCard:hover,
+  body.fas-christmas-season .storyCard:hover,
+  body.fas-christmas-season .pillars article:hover,
+  body.fas-christmas-season .missionGrid > div:hover,
+  body.fas-christmas-season .blogCard:hover,
+  body.fas-christmas-season .sermonCard:hover,
+  body.fas-christmas-season .ebookCard:hover {
+    transform: translateY(-6px);
+    border-color: rgba(186,151,87,.78) !important;
+    box-shadow: 0 20px 44px rgba(22,54,36,.14) !important;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  body.fas-christmas-season::after,
+  body.fas-christmas-season .fasChristmasStarField,
+  body.fas-christmas-season .fasBethlehemStar,
+  body.fas-christmas-season .fasChristmasSky::before {
+    animation: none !important;
+  }
+}
+
