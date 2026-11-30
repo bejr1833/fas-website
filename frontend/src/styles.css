@@ -24126,11 +24126,15 @@ body.fas-christmas-season .fasChristmasMessage { display: flex; }
 }
 @media (max-width: 760px) {
   .fasMangerScene {
-    right: -3%;
-    width: 58vw;
-    height: 34vw;
-    min-height: 125px;
-    opacity: .62;
+    /* Keep the manger in the visible gap above the event card on phones. */
+    right: 4%;
+    top: 55%;
+    bottom: auto;
+    width: 30vw;
+    height: 19vw;
+    min-height: 88px;
+    max-height: 118px;
+    opacity: .82;
   }
   .fasMangerStable { width: 86%; }
   .fasMangerGlow { width: 82px; height: 60px; bottom: 38px; }
