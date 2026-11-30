@@ -1791,6 +1791,16 @@ function MediaPage({ data, darkMode, toggleDarkMode }) {
 }
 
 function App() {
+  // Automatically enable the FAS Christmas atmosphere from Nov 25 through Jan 2.
+  useEffect(() => {
+    const now = new Date();
+    const seasonYear = now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
+    const seasonStart = new Date(seasonYear, 10, 25);
+    const seasonEnd = new Date(seasonYear + 1, 0, 3);
+    const isChristmasSeason = now >= seasonStart && now < seasonEnd;
+    document.body.classList.toggle("fas-christmas-season", isChristmasSeason);
+    return () => document.body.classList.remove("fas-christmas-season");
+  }, []);
   const ebookCarouselRef = useRef(null);
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
   const isHomePage = currentPath === "/";
