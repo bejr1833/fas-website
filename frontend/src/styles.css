@@ -24028,3 +24028,117 @@ body.fas-christmas-season .fasChristmasMessage { display: flex; }
   .fasFallingStar { display: none; }
 }
 
+/* Bethlehem manger silhouette — quiet visual focal point beneath the star */
+.fasMangerScene {
+  position: absolute;
+  z-index: 1;
+  right: 14%;
+  bottom: 0;
+  width: min(38vw, 430px);
+  height: min(25vw, 230px);
+  min-height: 150px;
+  pointer-events: none;
+  opacity: .92;
+}
+.fasMangerStable {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  width: 78%;
+  height: 74%;
+  transform: translateX(-50%);
+  background: #06130f;
+  clip-path: polygon(0 32%, 50% 0, 100% 32%, 94% 32%, 94% 100%, 6% 100%, 6% 32%);
+  filter: drop-shadow(0 -3px 12px rgba(224,190,121,.10));
+}
+.fasMangerStable::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 13%;
+  width: 37%;
+  height: 90%;
+  transform: translateX(-50%);
+  background: #10251b;
+  clip-path: polygon(50% 0, 100% 24%, 100% 100%, 0 100%, 0 24%);
+}
+.fasMangerGlow {
+  position: absolute;
+  left: 50%;
+  bottom: 48px;
+  width: 120px;
+  height: 90px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(244,211,143,.23), rgba(225,186,112,.08) 42%, transparent 72%);
+  filter: blur(8px);
+  animation: fasMangerWarmth 4s ease-in-out infinite alternate;
+}
+@keyframes fasMangerWarmth {
+  from { opacity: .55; transform: translateX(-50%) scale(.92); }
+  to { opacity: 1; transform: translateX(-50%) scale(1.12); }
+}
+.fasMangerHay {
+  position: absolute;
+  left: 50%;
+  bottom: 34px;
+  width: 96px;
+  height: 22px;
+  transform: translateX(-50%);
+  border-radius: 50% 50% 2px 2px;
+  background: #b49358;
+  box-shadow: 0 0 22px rgba(223,187,119,.20);
+}
+.fasMangerCradle {
+  position: absolute;
+  left: 50%;
+  bottom: 21px;
+  width: 72px;
+  height: 23px;
+  transform: translateX(-50%);
+  border: 3px solid #a9854b;
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+  background: linear-gradient(180deg, #d4b77d, #87683d);
+  box-shadow: 0 4px 12px rgba(0,0,0,.24);
+}
+.fasMangerCradle::before,
+.fasMangerCradle::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  width: 3px;
+  height: 12px;
+  background: #a9854b;
+}
+.fasMangerCradle::before { left: 9px; transform: rotate(13deg); }
+.fasMangerCradle::after { right: 9px; transform: rotate(-13deg); }
+.fasMangerCradle i {
+  position: absolute;
+  left: 50%;
+  top: -15px;
+  width: 34px;
+  height: 13px;
+  transform: translateX(-50%);
+  border-radius: 50% 50% 40% 40%;
+  background: #f1dfb7;
+  box-shadow: 0 0 16px 5px rgba(243,211,151,.42);
+}
+@media (max-width: 760px) {
+  .fasMangerScene {
+    right: -3%;
+    width: 58vw;
+    height: 34vw;
+    min-height: 125px;
+    opacity: .62;
+  }
+  .fasMangerStable { width: 86%; }
+  .fasMangerGlow { width: 82px; height: 60px; bottom: 38px; }
+  .fasMangerHay { width: 68px; bottom: 28px; }
+  .fasMangerCradle { width: 52px; height: 18px; bottom: 17px; }
+  .fasMangerCradle i { width: 25px; height: 10px; top: -12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fasMangerGlow { animation: none !important; }
+}
+
