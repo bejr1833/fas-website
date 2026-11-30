@@ -5408,6 +5408,12 @@ function App() {
             <span className="fasBethlehemStar"><i></i></span>
             <span className="fasFallingStar"></span>
             <span className="fasChristmasHorizon"></span>
+            <span className="fasMangerScene" aria-hidden="true">
+              <span className="fasMangerStable"></span>
+              <span className="fasMangerHay"></span>
+              <span className="fasMangerCradle"><i></i></span>
+              <span className="fasMangerGlow"></span>
+            </span>
           </div>
           <div className="heroCopy reveal-item reveal-left">
             <div className="fasChristmasMessage">
