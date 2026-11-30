@@ -1791,15 +1791,27 @@ function MediaPage({ data, darkMode, toggleDarkMode }) {
 }
 
 function App() {
-  // Automatically enable the FAS Christmas atmosphere from Nov 25 through Jan 2.
+  // Seasonal themes: Christmas (Dec 1–25), New Year (Dec 26–Jan 1),
+  // then automatically restore the original FAS theme from Jan 2.
   useEffect(() => {
-    const now = new Date();
-    const seasonYear = now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
-    const seasonStart = new Date(seasonYear, 10, 25);
-    const seasonEnd = new Date(seasonYear + 1, 0, 3);
-    const isChristmasSeason = now >= seasonStart && now < seasonEnd;
-    document.body.classList.toggle("fas-christmas-season", isChristmasSeason);
-    return () => document.body.classList.remove("fas-christmas-season");
+    const updateSeasonTheme = () => {
+      const now = new Date();
+      const year = now.getFullYear();
+      const christmasStart = new Date(year, 11, 1);
+      const christmasEnd = new Date(year, 11, 26);
+      const newYearStart = new Date(year, 11, 26);
+      const newYearEnd = new Date(year + 1, 0, 2);
+      const isChristmas = now >= christmasStart && now < christmasEnd;
+      const isNewYear = now >= newYearStart && now < newYearEnd;
+      document.body.classList.toggle("fas-christmas-season", isChristmas);
+      document.body.classList.toggle("fas-newyear-season", isNewYear);
+    };
+    updateSeasonTheme();
+    const timer = window.setInterval(updateSeasonTheme, 60 * 1000);
+    return () => {
+      window.clearInterval(timer);
+      document.body.classList.remove("fas-christmas-season", "fas-newyear-season");
+    };
   }, []);
   const ebookCarouselRef = useRef(null);
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -5408,12 +5420,6 @@ function App() {
             <span className="fasBethlehemStar"><i></i></span>
             <span className="fasFallingStar"></span>
             <span className="fasChristmasHorizon"></span>
-            <span className="fasMangerScene" aria-hidden="true">
-              <span className="fasMangerStable"></span>
-              <span className="fasMangerHay"></span>
-              <span className="fasMangerCradle"><i></i></span>
-              <span className="fasMangerGlow"></span>
-            </span>
           </div>
           <div className="heroCopy reveal-item reveal-left">
             <div className="fasChristmasMessage">
