@@ -25222,3 +25222,94 @@ html[data-theme="dark"] .site[data-page="home"] .heroNext .heroNextContent p {
   color: #41483f !important;
   -webkit-text-fill-color: #41483f !important;
 }
+
+
+/* FINAL HOMEPAGE HEADER + THEME CONTROL CONTRAST FIX
+   Screenshots showed the glass header washing out ivory type and the moon
+   icon sitting on a pale button. Use a stable evergreen surface instead. */
+.site[data-page="home"] .homepageSlideshow .slideshowHeader {
+  position: relative;
+  z-index: 2;
+  background: #102d20 !important;
+  background-image: linear-gradient(135deg, #153b2a 0%, #0d281d 100%) !important;
+  border: 1px solid rgba(211, 183, 125, .34) !important;
+  border-radius: 18px !important;
+  padding: clamp(18px, 2.4vw, 30px) !important;
+  margin: 0 0 16px !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 10px 28px rgba(0,0,0,.16) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader .sectionLabel,
+.site[data-page="home"] .homepageSlideshow .slideshowHeader .sectionLabel *,
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2,
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2 * {
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: none !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2 {
+  color: #fffaf0 !important;
+  -webkit-text-fill-color: #fffaf0 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader h2 em {
+  color: #e0bd78 !important;
+  -webkit-text-fill-color: #e0bd78 !important;
+}
+.site[data-page="home"] .homepageSlideshow .slideshowHeader .sectionLabel {
+  color: #f0d69e !important;
+  -webkit-text-fill-color: #f0d69e !important;
+}
+.site[data-page="home"] .navbar .themeToggle {
+  display: inline-grid !important;
+  place-items: center !important;
+  width: 54px !important;
+  height: 54px !important;
+  padding: 0 !important;
+  color: #f7e8c5 !important;
+  -webkit-text-fill-color: #f7e8c5 !important;
+  background: #173d2c !important;
+  border: 1px solid #c9ad72 !important;
+  box-shadow: 0 5px 16px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.site[data-page="home"] .navbar .themeToggle svg,
+.site[data-page="home"] .navbar .themeToggle svg * {
+  color: #f7e8c5 !important;
+  stroke: #f7e8c5 !important;
+  fill: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  stroke-width: 2.25 !important;
+}
+.site[data-page="home"] .navbar .navCta,
+.site[data-page="home"] .navbar .navCta * {
+  color: #102d20 !important;
+  -webkit-text-fill-color: #102d20 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.site[data-page="home"] .navbar .navCta svg {
+  stroke: #102d20 !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .navbar .themeToggle:focus-visible,
+.site[data-page="home"] .navbar .navCta:focus-visible {
+  outline: 3px solid #f0d69e !important;
+  outline-offset: 4px !important;
+}
+@media (max-width: 850px) {
+  .site[data-page="home"] .homepageSlideshow .slideshowHeader {
+    padding: 16px !important;
+    border-radius: 14px !important;
+    margin-bottom: 12px !important;
+  }
+  .site[data-page="home"] .homepageSlideshow .slideshowHeader h2 {
+    line-height: 1.12 !important;
+  }
+  .site[data-page="home"] .navbar .themeToggle {
+    width: 48px !important;
+    height: 48px !important;
+  }
+}
