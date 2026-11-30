@@ -5403,7 +5403,18 @@ function App() {
 
       <main id="top">
         <section className="hero reveal-section">
+          <div className="fasChristmasSky" aria-hidden="true">
+            <span className="fasChristmasStarField"></span>
+            <span className="fasBethlehemStar"><i></i></span>
+            <span className="fasFallingStar"></span>
+            <span className="fasChristmasHorizon"></span>
+          </div>
           <div className="heroCopy reveal-item reveal-left">
+            <div className="fasChristmasMessage">
+              <span>THE LIGHT HAS COME</span>
+              <strong>“For unto us a Child is born.”</strong>
+              <small>ISAIAH 9:6</small>
+            </div>
             <span className="eyebrow">
               FAITH - FELLOWSHIP - TRUTH
             </span>
