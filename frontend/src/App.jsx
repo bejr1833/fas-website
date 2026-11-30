@@ -5423,42 +5423,85 @@ function App() {
             <span className="fasChristmasHorizon"></span>
           </div>
           <div className="fasChristmasSanta" aria-hidden="true">
-            <svg viewBox="0 0 220 142" role="presentation">
+            <svg viewBox="0 0 440 190" role="presentation">
               <defs>
-                <linearGradient id="fasSantaRed" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stopColor="#D94B4D"/><stop offset="1" stopColor="#861E2A"/>
+                <linearGradient id="sleighRuby" x1="0" y1="0" x2="0.9" y2="1">
+                  <stop offset="0" stopColor="#E85A55"/><stop offset=".48" stopColor="#A91F32"/><stop offset="1" stopColor="#641522"/>
                 </linearGradient>
-                <linearGradient id="fasSantaGold" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stopColor="#F8E4A8"/><stop offset="1" stopColor="#B9873E"/>
+                <linearGradient id="sleighGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#FFF0B8"/><stop offset=".5" stopColor="#D6AD58"/><stop offset="1" stopColor="#9A6A2D"/>
                 </linearGradient>
-                <linearGradient id="fasSantaFur" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stopColor="#FFFFFF"/><stop offset="1" stopColor="#D9D7CF"/>
+                <linearGradient id="sleighFur" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stopColor="#FFFFFF"/><stop offset="1" stopColor="#D9D5CA"/>
                 </linearGradient>
-                <filter id="fasSantaGlow"><feGaussianBlur stdDeviation="3"/></filter>
+                <linearGradient id="sleighWood" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#8A4B2A"/><stop offset="1" stopColor="#422319"/>
+                </linearGradient>
+                <filter id="sleighShadow" x="-20%" y="-30%" width="140%" height="170%">
+                  <feGaussianBlur stdDeviation="4"/>
+                </filter>
               </defs>
-              <ellipse cx="113" cy="126" rx="84" ry="8" fill="#071F17" opacity=".22"/>
-              <path d="M25 101c27-8 45-8 69-2 35 9 63 7 94-5l8 9c-25 23-70 27-117 14-22-6-39-6-55-2l-8-14Z" fill="url(#fasSantaRed)" stroke="url(#fasSantaGold)" strokeWidth="3"/>
-              <path d="M19 112c37 20 115 22 166-3" fill="none" stroke="#F0D28B" strokeWidth="4" strokeLinecap="round"/>
-              <path d="M37 91c16-25 47-33 78-26 18 4 29 17 35 35-31 14-82 14-113-9Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="2"/>
-              <path d="M75 62c-4-15 6-31 24-34 17-3 31 7 34 24l-5 24-42 6Z" fill="#E9B995"/>
-              <path d="M72 61c-8-21 1-43 22-49 20-6 40 7 43 28-13-7-25-9-37-2-8 5-16 13-28 23Z" fill="url(#fasSantaRed)"/>
-              <path d="M65 44c-2-11 8-19 17-17 9-11 28-10 35 2 12-1 20 10 15 20-17-8-41-8-67-5Z" fill="url(#fasSantaFur)" stroke="#D5D0C4" strokeWidth="1.5"/>
-              <circle cx="139" cy="25" r="9" fill="url(#fasSantaFur)"/>
-              <path d="M76 70c8 22 38 31 58 10-2 26-15 39-31 38-20-1-33-19-27-48Z" fill="url(#fasSantaFur)" stroke="#D5D0C4" strokeWidth="1.4"/>
-              <path d="M87 61c4-3 8-3 12 0m14 0c4-3 8-3 12 0" fill="none" stroke="#573B30" strokeWidth="2.2" strokeLinecap="round"/>
-              <ellipse cx="101" cy="69" rx="3" ry="4" fill="#34251F"/><ellipse cx="122" cy="69" rx="3" ry="4" fill="#34251F"/>
-              <path d="M106 81c5 4 10 4 15 0" fill="none" stroke="#9B5549" strokeWidth="2" strokeLinecap="round"/>
-              <path d="M137 79c15-9 25-17 29-31l10 3c-1 22-12 39-32 49Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="1.5"/>
+              <ellipse cx="217" cy="166" rx="190" ry="10" fill="#001B13" opacity=".3" filter="url(#sleighShadow)"/>
+              {/* Reindeer pair leading the sleigh */}
+              <g transform="translate(278 35)" stroke="#68452D" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                <g fill="#9A6844">
+                  <path d="M25 57c7-18 25-24 43-16l17 13-9 17-35 2-18-7Z"/>
+                  <path d="M69 48 84 32l18 5 8 14-12 8-21-3Z"/>
+                  <path d="m96 38 7-12 5 2-4 15Z"/>
+                  <path d="M38 67 34 98l-5 17 8 2 10-18 8-24m22-11 3 28 9 17 7-3-5-21 1-22" fill="none"/>
+                  <path d="M89 33 85 15m0 8-12-9m13 13 12-11m-9 8 2-14m12 19 9-9m-9 9 13 1" fill="none" stroke="#8D633E" strokeWidth="4"/>
+                  <path d="M21 53 7 43 4 48l15 15" fill="none"/>
+                </g>
+                <path d="M88 53c8 3 14 2 20-2" fill="none" stroke="#3B2920" strokeWidth="2"/>
+                <circle cx="96" cy="45" r="2.5" fill="#211812" stroke="none"/>
+                <path d="M82 54 95 59 92 69 78 64Z" fill="#A51F31" stroke="#D9B15E" strokeWidth="2"/>
+                <path d="M88 59 102 64" fill="none" stroke="#D9B15E" strokeWidth="2"/>
+                <path d="M26 59 4 55" fill="none" stroke="#D9B15E" strokeWidth="2"/>
+              </g>
+              <g transform="translate(342 65) scale(.72)" stroke="#68452D" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M25 57c7-18 25-24 43-16l17 13-9 17-35 2-18-7Z" fill="#B17A4E"/>
+                <path d="M69 48 84 32l18 5 8 14-12 8-21-3Z" fill="#B17A4E"/>
+                <path d="m96 38 7-12 5 2-4 15Z" fill="#B17A4E"/>
+                <path d="M38 67 34 98l-5 17 8 2 10-18 8-24m22-11 3 28 9 17 7-3-5-21 1-22" fill="none"/>
+                <path d="M89 33 85 15m0 8-12-9m13 13 12-11m-9 8 2-14m12 19 9-9m-9 9 13 1" fill="none" stroke="#8D633E" strokeWidth="4"/>
+                <path d="M82 54 95 59 92 69 78 64Z" fill="#A51F31" stroke="#D9B15E" strokeWidth="2"/>
+                <circle cx="96" cy="45" r="2.5" fill="#211812" stroke="none"/>
+              </g>
+              {/* Gold reins from reindeer to sleigh */}
+              <path d="M292 91c-35 8-44 24-72 31M353 104c-46 2-61 12-89 20" fill="none" stroke="#D8B15F" strokeWidth="2.2" strokeDasharray="4 3"/>
+              {/* Sleigh runners and curled front */}
+              <path d="M28 143c-8 16 3 27 30 28h157c34 0 52-9 59-22 3-6-1-11-7-10-8 2-12 10-25 12H58c-16 0-22-5-18-12 3-5-7-8-12 4Z" fill="none" stroke="url(#sleighGold)" strokeWidth="6" strokeLinecap="round"/>
+              <path d="M30 140c-10-13-8-28 6-35 7-4 15-3 21 2-11 1-17 8-15 16 2 7 8 10 18 10" fill="none" stroke="url(#sleighGold)" strokeWidth="5" strokeLinecap="round"/>
+              {/* Sleigh body */}
+              <path d="M42 88c36 11 85 14 139 10 30-2 55-12 73-26l13 10c-11 37-38 54-83 57H87c-35 0-53-17-45-51Z" fill="url(#sleighRuby)" stroke="url(#sleighGold)" strokeWidth="4"/>
+              <path d="M48 101c48 12 125 13 183-2" fill="none" stroke="#F5D88E" strokeWidth="3" opacity=".9"/>
+              <path d="M60 120c50 11 120 10 166-3" fill="none" stroke="#681827" strokeWidth="3" opacity=".8"/>
+              <path d="M75 85c-1-16 10-27 25-29h77c18 0 33 11 40 29-42 14-99 15-142 0Z" fill="#7E1B2A" stroke="url(#sleighGold)" strokeWidth="3"/>
+              {/* Gift parcels */}
+              <g stroke="#E7C77B" strokeWidth="2">
+                <rect x="58" y="70" width="34" height="25" rx="4" fill="#1E654B"/>
+                <path d="M75 70v25m-17-13h34" fill="none"/>
+                <rect x="91" y="62" width="38" height="32" rx="4" fill="#D8A64E"/>
+                <path d="M110 62v32m-19-16h38" fill="none"/>
+                <path d="M105 62c-13-12-1-18 5-8 7-10 18-4 5 8" fill="none"/>
+              </g>
+              {/* Santa body seated in sleigh */}
+              <path d="M122 80c1-23 13-36 35-37 23-1 37 16 38 40l-8 17h-58Z" fill="url(#sleighRuby)" stroke="#D5AD60" strokeWidth="2"/>
+              <path d="M130 84c9-8 42-8 57 0l-1 10h-56Z" fill="url(#sleighFur)"/>
+              <path d="M143 49c-3-15 7-28 23-29 16-1 27 10 26 26l-6 17-36 2Z" fill="#E9B995"/>
+              <path d="M137 47c-7-17 1-34 17-39 19-6 37 5 39 25-15-6-27-6-37 2-8 6-12 10-19 12Z" fill="url(#sleighRuby)"/>
+              <path d="M134 35c-2-9 7-15 15-13 8-9 23-8 29 2 11-1 17 8 13 16-17-6-39-8-57-5Z" fill="url(#sleighFur)" stroke="#D4D0C7" strokeWidth="1.5"/>
+              <circle cx="199" cy="18" r="8" fill="url(#sleighFur)"/>
+              <path d="M143 58c9 19 31 25 48 8-2 20-14 30-27 28-16-2-26-17-21-36Z" fill="url(#sleighFur)" stroke="#D4D0C7" strokeWidth="1.3"/>
+              <ellipse cx="158" cy="48" rx="2.5" ry="3.5" fill="#38271F"/><ellipse cx="178" cy="48" rx="2.5" ry="3.5" fill="#38271F"/>
+              <path d="M163 59c4 3 8 3 12 0" fill="none" stroke="#9B5549" strokeWidth="2" strokeLinecap="round"/>
+              {/* Raised waving arm */}
               <g className="fasSantaWave">
-                <path d="M159 57c7-8 12-16 17-24l9 5-13 31Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="1.5"/>
-                <path d="M175 35c-5-5-4-12 0-16l5 8 2-16c0-4 5-4 6 0l1 13 5-11c2-4 7-1 5 3l-4 13 8-7c4-3 8 2 5 6l-10 13c-5 7-15 7-18 0Z" fill="#E9B995" stroke="#C98E73" strokeWidth="1.4" strokeLinejoin="round"/>
-                <path d="m180 34 2-6m7 7 2-7m5 7 3-5" fill="none" stroke="#C98E73" strokeWidth="1.2" strokeLinecap="round"/>
+                <path d="M187 71c10-11 15-20 18-31l12 4c-1 21-10 34-23 44Z" fill="url(#sleighRuby)" stroke="#D6AD58" strokeWidth="2"/>
+                <path d="M203 43c-5-5-4-12 0-16l6 8 1-17c0-4 5-4 6 0l1 13 5-12c2-4 7-1 5 3l-4 14 8-8c4-3 8 2 5 6l-11 14c-5 7-15 7-21-5Z" fill="#E9B995" stroke="#C98E73" strokeWidth="1.5" strokeLinejoin="round"/>
               </g>
-              <path d="M22 90c-9-10-7-22 2-30 5 12 7 22 4 31" fill="none" stroke="#D9B56C" strokeWidth="2"/>
-              <g fill="#F1D58F">
-                <path d="m193 18 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
-                <circle cx="49" cy="32" r="2.5"/><circle cx="201" cy="75" r="2"/>
-              </g>
+              <path d="M119 93h84" stroke="#F3D990" strokeWidth="2" opacity=".8"/>
+              <g fill="#F5D88E"><circle cx="47" cy="56" r="3"/><path d="m242 25 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
             </svg>
           </div>
           <div className="heroCopy reveal-item reveal-left">
