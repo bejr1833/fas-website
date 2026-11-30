@@ -26,6 +26,8 @@
              (now >= newYearStart && now < newYearEnd));
           if (isSeasonal) {
             document.documentElement.setAttribute("data-fas-seasonal-home", "true");
+            var browserTheme = document.querySelector('meta[name="theme-color"]');
+            if (browserTheme) browserTheme.setAttribute("content", "#003b2b");
           }
         } catch (error) {}
       })();
@@ -36,9 +38,17 @@
       html[data-fas-seasonal-home="true"] #root {
         background: #003b2b !important;
       }
+      html[data-fas-seasonal-home="true"] {
+        color-scheme: dark;
+        background-color: #003b2b !important;
+      }
+      html[data-fas-seasonal-home="true"] body {
+        min-height: 100%;
+        background-color: #003b2b !important;
+      }
     </style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111112" />
+    <meta name="theme-color" content="#003b2b" />
     <meta name="color-scheme" content="light dark" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="icon" type="image/svg+xml" href="/branding/fas-favicon.svg" />
