@@ -24609,3 +24609,310 @@ body.fas-christmas-season .fasChristmasSky::before {
   }
 }
 
+/* CHRISTMAS ACCESSIBILITY PASS — explicit contrast for every major page
+   and content component. These rules intentionally come last in the file. */
+body.fas-christmas-season {
+  --text: #25342a;
+  --text-muted: #536257;
+  --accent: #80642f;
+  --border: rgba(153,126,76,.38);
+}
+body.fas-christmas-season .heroNext,
+body.fas-christmas-season .heroNext * {
+  color: #263128 !important;
+  -webkit-text-fill-color: #263128 !important;
+}
+body.fas-christmas-season .heroNextType,
+body.fas-christmas-season .heroNextLabel,
+body.fas-christmas-season .heroNextDate,
+body.fas-christmas-season .heroNextWeekday,
+body.fas-christmas-season .heroNextTime,
+body.fas-christmas-season .heroNextLink,
+body.fas-christmas-season .heroNextLink--ended {
+  background: #f3e8c9 !important;
+  color: #344333 !important;
+  -webkit-text-fill-color: #344333 !important;
+  border-color: #c8ad72 !important;
+}
+body.fas-christmas-season .heroNextLabel,
+body.fas-christmas-season .heroNextType {
+  font-weight: 800 !important;
+  letter-spacing: .12em;
+}
+body.fas-christmas-season .heroNextTop,
+body.fas-christmas-season .heroNextContent,
+body.fas-christmas-season .heroNextEmpty,
+body.fas-christmas-season .heroNextEmpty p,
+body.fas-christmas-season .heroNext h2,
+body.fas-christmas-season .heroNext p {
+  color: #263128 !important;
+  -webkit-text-fill-color: #263128 !important;
+}
+body.fas-christmas-season .heroNextTop {
+  border-bottom-color: rgba(65,76,60,.22) !important;
+}
+body.fas-christmas-season .sectionLabel,
+body.fas-christmas-season .eyebrow,
+body.fas-christmas-season .eventType,
+body.fas-christmas-season .sectionTop a,
+body.fas-christmas-season .devotionalHomeDate,
+body.fas-christmas-season .devotionsTodayEyebrow,
+body.fas-christmas-season .devotionsCalendarKicker,
+body.fas-christmas-season .devotionsCalendarLegend,
+body.fas-christmas-season .devotionsUpcomingDate,
+body.fas-christmas-season .devotionalArticleEyebrow,
+body.fas-christmas-season .devotionalBodyLabel,
+body.fas-christmas-season .devotionalTeluguLabel,
+body.fas-christmas-season .blogArticleEyebrow,
+body.fas-christmas-season .blogCategory,
+body.fas-christmas-season .resourceLibraryHero,
+body.fas-christmas-season .resourceLibraryMain .sectionLabel,
+body.fas-christmas-season .fasMediaEyebrow,
+body.fas-christmas-season .fasMediaSectionHead,
+body.fas-christmas-season .eventDetailsModalEyebrow {
+  color: #765b2b !important;
+  -webkit-text-fill-color: #765b2b !important;
+}
+/* Homepage and inner-page editorial copy on light sections. */
+body.fas-christmas-season .introSection,
+body.fas-christmas-season .missionSection,
+body.fas-christmas-season .storySection,
+body.fas-christmas-season .storiesSection,
+body.fas-christmas-season .eventsSection,
+body.fas-christmas-season .blogSection,
+body.fas-christmas-season .sermonSection,
+body.fas-christmas-season .videoSection,
+body.fas-christmas-season .ebookSection,
+body.fas-christmas-season .gallerySection,
+body.fas-christmas-season .devotionalHomeSection,
+body.fas-christmas-season .homeDevotionalLibrary,
+body.fas-christmas-season .latestBlogStrip,
+body.fas-christmas-season .devotionsPageMain,
+body.fas-christmas-season .devotionalPageMain,
+body.fas-christmas-season .eventsPageMain,
+body.fas-christmas-season .resourceLibraryMain,
+body.fas-christmas-season .fasMediaMain,
+body.fas-christmas-season .blogArticle {
+  color: #29362c !important;
+}
+body.fas-christmas-season .introSection h1,
+body.fas-christmas-season .introSection h2,
+body.fas-christmas-season .introSection h3,
+body.fas-christmas-season .missionSection h1,
+body.fas-christmas-season .missionSection h2,
+body.fas-christmas-season .missionSection h3,
+body.fas-christmas-season .storySection h1,
+body.fas-christmas-season .storySection h2,
+body.fas-christmas-season .storySection h3,
+body.fas-christmas-season .storiesSection h1,
+body.fas-christmas-season .storiesSection h2,
+body.fas-christmas-season .storiesSection h3,
+body.fas-christmas-season .eventsSection h1,
+body.fas-christmas-season .eventsSection h2,
+body.fas-christmas-season .eventsSection h3,
+body.fas-christmas-season .blogSection h1,
+body.fas-christmas-season .blogSection h2,
+body.fas-christmas-season .blogSection h3,
+body.fas-christmas-season .sermonSection h1,
+body.fas-christmas-season .sermonSection h2,
+body.fas-christmas-season .sermonSection h3,
+body.fas-christmas-season .videoSection h1,
+body.fas-christmas-season .videoSection h2,
+body.fas-christmas-season .ebookSection h1,
+body.fas-christmas-season .ebookSection h2,
+body.fas-christmas-season .gallerySection h1,
+body.fas-christmas-season .gallerySection h2,
+body.fas-christmas-season .devotionsPageMain h1,
+body.fas-christmas-season .devotionsPageMain h2,
+body.fas-christmas-season .devotionalPageMain h1,
+body.fas-christmas-season .devotionalPageMain h2,
+body.fas-christmas-season .eventsPageMain h1,
+body.fas-christmas-season .eventsPageMain h2,
+body.fas-christmas-season .resourceLibraryMain h1,
+body.fas-christmas-season .resourceLibraryMain h2,
+body.fas-christmas-season .fasMediaMain h1,
+body.fas-christmas-season .fasMediaMain h2,
+body.fas-christmas-season .blogArticle h1,
+body.fas-christmas-season .blogArticle h2 {
+  color: #1d2c22 !important;
+  -webkit-text-fill-color: #1d2c22 !important;
+}
+body.fas-christmas-season .introSection p,
+body.fas-christmas-season .missionSection p,
+body.fas-christmas-season .storySection p,
+body.fas-christmas-season .storiesSection p,
+body.fas-christmas-season .eventsSection p,
+body.fas-christmas-season .blogSection p,
+body.fas-christmas-season .sermonSection p,
+body.fas-christmas-season .videoSection p,
+body.fas-christmas-season .ebookSection p,
+body.fas-christmas-season .gallerySection p,
+body.fas-christmas-season .devotionsPageMain p,
+body.fas-christmas-season .devotionalPageMain p,
+body.fas-christmas-season .eventsPageMain p,
+body.fas-christmas-season .resourceLibraryMain p,
+body.fas-christmas-season .fasMediaMain p,
+body.fas-christmas-season .blogArticle p,
+body.fas-christmas-season .blogArticle li {
+  color: #4b594e !important;
+  -webkit-text-fill-color: #4b594e !important;
+}
+/* Inner-page cards, archive entries, forms, modals and resource tiles. */
+body.fas-christmas-season .devotionalArticle,
+body.fas-christmas-season .devotionalScripture,
+body.fas-christmas-season .devotionalImpact,
+body.fas-christmas-season .devotionalPrayer,
+body.fas-christmas-season .devotionalApplication,
+body.fas-christmas-season .devotionalRelated,
+body.fas-christmas-season .devotionsTodayCard,
+body.fas-christmas-season .devotionsCalendarShell,
+body.fas-christmas-season .devotionsUpcomingItem,
+body.fas-christmas-season .devotionDay,
+body.fas-christmas-season .eventDetailsModal,
+body.fas-christmas-season .pastEventCard,
+body.fas-christmas-season .relatedArticleCard,
+body.fas-christmas-season .blogCommentCard,
+body.fas-christmas-season .videoCard,
+body.fas-christmas-season .resourcePdfCard,
+body.fas-christmas-season .ebookCard,
+body.fas-christmas-season .fasMediaFeature,
+body.fas-christmas-season .fasMediaVideoCard,
+body.fas-christmas-season .supportCard,
+body.fas-christmas-season .contactFormWrap,
+body.fas-christmas-season .galleryCard {
+  background: linear-gradient(145deg,#fffefa,#f1f0e7) !important;
+  border-color: rgba(163,137,87,.42) !important;
+  color: #27352b !important;
+}
+body.fas-christmas-season .devotionalArticle *,
+body.fas-christmas-season .devotionalScripture *,
+body.fas-christmas-season .devotionalImpact *,
+body.fas-christmas-season .devotionalPrayer *,
+body.fas-christmas-season .devotionalApplication *,
+body.fas-christmas-season .devotionalRelated *,
+body.fas-christmas-season .devotionsTodayCard *,
+body.fas-christmas-season .devotionsCalendarShell *,
+body.fas-christmas-season .devotionsUpcomingItem *,
+body.fas-christmas-season .devotionDay *,
+body.fas-christmas-season .eventDetailsModal *,
+body.fas-christmas-season .pastEventCard *,
+body.fas-christmas-season .relatedArticleCard *,
+body.fas-christmas-season .blogCommentCard *,
+body.fas-christmas-season .videoCard *,
+body.fas-christmas-season .resourcePdfCard *,
+body.fas-christmas-season .ebookCard *,
+body.fas-christmas-season .fasMediaFeature *,
+body.fas-christmas-season .fasMediaVideoCard *,
+body.fas-christmas-season .supportCard *,
+body.fas-christmas-season .contactFormWrap *,
+body.fas-christmas-season .galleryCard * {
+  color: #27352b !important;
+  -webkit-text-fill-color: #27352b;
+}
+body.fas-christmas-season .devotionalArticle a,
+body.fas-christmas-season .devotionalRelated a,
+body.fas-christmas-season .devotionsUpcomingItem a,
+body.fas-christmas-season .eventDetailsModal a,
+body.fas-christmas-season .relatedArticleCard a,
+body.fas-christmas-season .resourcePdfCard a,
+body.fas-christmas-season .ebookCard a,
+body.fas-christmas-season .supportCard a {
+  color: #526c50 !important;
+  -webkit-text-fill-color: #526c50 !important;
+  text-decoration-color: rgba(82,108,80,.45);
+}
+body.fas-christmas-season input,
+body.fas-christmas-season textarea,
+body.fas-christmas-season select {
+  color: #25342a !important;
+  background: #fffefa !important;
+  border-color: #c9bd9d !important;
+}
+body.fas-christmas-season input::placeholder,
+body.fas-christmas-season textarea::placeholder {
+  color: #687267 !important;
+  opacity: 1 !important;
+}
+/* The dark feature panels deliberately retain light copy. */
+body.fas-christmas-season .darkSection,
+body.fas-christmas-season .supportSection,
+body.fas-christmas-season footer {
+  color: #f4f0e5 !important;
+}
+body.fas-christmas-season .darkSection h1,
+body.fas-christmas-season .darkSection h2,
+body.fas-christmas-season .darkSection h3,
+body.fas-christmas-season .darkSection p,
+body.fas-christmas-season .supportSection h1,
+body.fas-christmas-season .supportSection h2,
+body.fas-christmas-season .supportSection h3,
+body.fas-christmas-season .supportSection p,
+body.fas-christmas-season footer h1,
+body.fas-christmas-season footer h2,
+body.fas-christmas-season footer h3,
+body.fas-christmas-season footer p,
+body.fas-christmas-season footer a {
+  color: #f2eddf !important;
+  -webkit-text-fill-color: #f2eddf !important;
+}
+/* Dark mode remains genuinely dark, with warm readable ivory typography. */
+html[data-theme="dark"] body.fas-christmas-season .section,
+html[data-theme="dark"] body.fas-christmas-season .softSection,
+html[data-theme="dark"] body.fas-christmas-season .eventsSection,
+html[data-theme="dark"] body.fas-christmas-season .introSection,
+html[data-theme="dark"] body.fas-christmas-season .missionSection,
+html[data-theme="dark"] body.fas-christmas-season .storySection,
+html[data-theme="dark"] body.fas-christmas-season .storiesSection,
+html[data-theme="dark"] body.fas-christmas-season .blogSection,
+html[data-theme="dark"] body.fas-christmas-season .sermonSection,
+html[data-theme="dark"] body.fas-christmas-season .videoSection,
+html[data-theme="dark"] body.fas-christmas-season .ebookSection,
+html[data-theme="dark"] body.fas-christmas-season .gallerySection,
+html[data-theme="dark"] body.fas-christmas-season .devotionsPageMain,
+html[data-theme="dark"] body.fas-christmas-season .devotionalPageMain,
+html[data-theme="dark"] body.fas-christmas-season .eventsPageMain,
+html[data-theme="dark"] body.fas-christmas-season .resourceLibraryMain,
+html[data-theme="dark"] body.fas-christmas-season .fasMediaMain,
+html[data-theme="dark"] body.fas-christmas-season .blogArticle {
+  background: #101f18 !important;
+  color: #f1eee5 !important;
+}
+html[data-theme="dark"] body.fas-christmas-season .section h1,
+html[data-theme="dark"] body.fas-christmas-season .section h2,
+html[data-theme="dark"] body.fas-christmas-season .section h3,
+html[data-theme="dark"] body.fas-christmas-season .section p,
+html[data-theme="dark"] body.fas-christmas-season .section li,
+html[data-theme="dark"] body.fas-christmas-season .devotionsPageMain *,
+html[data-theme="dark"] body.fas-christmas-season .devotionalPageMain *,
+html[data-theme="dark"] body.fas-christmas-season .eventsPageMain *,
+html[data-theme="dark"] body.fas-christmas-season .resourceLibraryMain *,
+html[data-theme="dark"] body.fas-christmas-season .fasMediaMain *,
+html[data-theme="dark"] body.fas-christmas-season .blogArticle {
+  color: #f1eee5 !important;
+  -webkit-text-fill-color: #f1eee5;
+}
+html[data-theme="dark"] body.fas-christmas-season .devotionalArticle,
+html[data-theme="dark"] body.fas-christmas-season .devotionsTodayCard,
+html[data-theme="dark"] body.fas-christmas-season .devotionsCalendarShell,
+html[data-theme="dark"] body.fas-christmas-season .devotionsUpcomingItem,
+html[data-theme="dark"] body.fas-christmas-season .eventDetailsModal,
+html[data-theme="dark"] body.fas-christmas-season .pastEventCard,
+html[data-theme="dark"] body.fas-christmas-season .relatedArticleCard,
+html[data-theme="dark"] body.fas-christmas-season .blogCommentCard,
+html[data-theme="dark"] body.fas-christmas-season .videoCard,
+html[data-theme="dark"] body.fas-christmas-season .resourcePdfCard,
+html[data-theme="dark"] body.fas-christmas-season .ebookCard,
+html[data-theme="dark"] body.fas-christmas-season .fasMediaFeature,
+html[data-theme="dark"] body.fas-christmas-season .fasMediaVideoCard,
+html[data-theme="dark"] body.fas-christmas-season .supportCard,
+html[data-theme="dark"] body.fas-christmas-season .contactFormWrap,
+html[data-theme="dark"] body.fas-christmas-season .galleryCard {
+  background: linear-gradient(145deg,#1b3025,#16271f) !important;
+  border-color: rgba(204,177,122,.34) !important;
+}
+html[data-theme="dark"] body.fas-christmas-season .heroNext,
+html[data-theme="dark"] body.fas-christmas-season .heroNext * {
+  color: #263128 !important;
+  -webkit-text-fill-color: #263128 !important;
+}
+
