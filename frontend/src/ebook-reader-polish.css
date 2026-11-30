@@ -365,3 +365,23 @@ body.fas-christmas-season .site[data-page="home"] .fasSantaSleigh {
     transform: translate3d(12px, 3px, 0) scale(.8);
   }
 }
+
+
+/* Santa greets visitors with a clear, repeated hand wave */
+body.fas-christmas-season .site[data-page="home"] .fasSantaWaveArm {
+  transform-box: view-box;
+  transform-origin: 179px 39px;
+  animation: fasSantaFriendlyWave 1.15s ease-in-out infinite;
+}
+@keyframes fasSantaFriendlyWave {
+  0%, 100% { transform: rotate(-9deg); }
+  25% { transform: rotate(24deg); }
+  50% { transform: rotate(-5deg); }
+  75% { transform: rotate(27deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.fas-christmas-season .site[data-page="home"] .fasSantaWaveArm {
+    animation: none !important;
+    transform: rotate(12deg);
+  }
+}
