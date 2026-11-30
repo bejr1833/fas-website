@@ -25020,3 +25020,38 @@ body.fas-christmas-season .site[data-page="home"] > .latestBlogStrip {
   background-color: transparent !important;
 }
 
+
+/* Accessible mobile navigation: keep menu panel and links high contrast. */
+@media (max-width: 850px) {
+  .navbar nav.mobileOpen,
+  html[data-theme="light"] .navbar nav.mobileOpen,
+  html[data-theme="dark"] .navbar nav.mobileOpen {
+    background: #fffefa !important;
+    border: 1px solid #d8d0bd !important;
+    box-shadow: 0 18px 45px rgba(0,0,0,.22) !important;
+  }
+  .navbar nav.mobileOpen a,
+  html[data-theme="light"] .navbar nav.mobileOpen a,
+  html[data-theme="dark"] .navbar nav.mobileOpen a {
+    color: #202820 !important;
+    -webkit-text-fill-color: #202820 !important;
+    opacity: 1 !important;
+  }
+  .navbar nav.mobileOpen a:hover,
+  .navbar nav.mobileOpen a:focus-visible,
+  .navbar nav.mobileOpen a[aria-current="page"] {
+    color: #173d2c !important;
+    -webkit-text-fill-color: #173d2c !important;
+    background: #edf2eb !important;
+  }
+  .navbar nav.mobileOpen .mobileConnectLink {
+    background: #173d2c !important;
+    color: #fffefa !important;
+    -webkit-text-fill-color: #fffefa !important;
+  }
+  .navbar .menuBtn {
+    background: #fffefa !important;
+    color: #173d2c !important;
+    border: 1px solid #c9b98f !important;
+  }
+}
