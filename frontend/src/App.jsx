@@ -5422,6 +5422,41 @@ function App() {
             <span className="fasFallingStar"></span>
             <span className="fasChristmasHorizon"></span>
           </div>
+          <div className="fasSantaFlight" aria-hidden="true">
+            <svg viewBox="0 0 320 112" role="presentation">
+              <g className="fasSantaClouds" fill="#F5F1E8">
+                <path d="M4 72c-8-12 3-25 16-23 5-18 31-18 38-1 14-5 27 7 23 20 14 2 16 20 2 25H19C6 93-2 84 4 72Z" opacity=".92"/>
+                <path d="M216 77c-6-9 2-18 12-17 4-13 22-14 28-1 10-3 19 5 16 15 10 2 11 14 1 17h-45c-10 0-16-7-12-14Z" opacity=".7"/>
+                <circle cx="101" cy="83" r="3" opacity=".75"/><circle cx="117" cy="91" r="2" opacity=".65"/>
+              </g>
+              <g className="fasSantaReindeer" fill="#8B6338" stroke="#8B6338" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M76 35c-8-8-18-9-25-3l-7 8 11 4 9-5 9 7 10-2Z"/>
+                <path d="M47 39 36 32 28 34 36 42 47 43Z"/>
+                <path d="M31 34 27 21m0 0-7-7m7 7 8-8m-8 8-1-11m1 11 10-4" fill="none"/>
+                <path d="M57 43 54 58m0 0-7 9m7-9 3 10m-3-10 9 8m-9-8-1 10" fill="none"/>
+                <path d="M72 43 72 57m0 0-6 9m6-9 5 9" fill="none"/>
+                <path d="M78 37 86 31" fill="none"/>
+                <circle cx="31" cy="36" r="2" fill="#D8A3A0" stroke="none"/>
+              </g>
+              <path d="M87 47c18 2 27 4 39 14" fill="none" stroke="#D4AF63" strokeWidth="2" strokeDasharray="3 4"/>
+              <g className="fasSantaSleigh">
+                <path d="M116 65h82l-10 16h-58c-10 0-16-6-14-16Z" fill="#9B2834" stroke="#E7C77F" strokeWidth="3"/>
+                <path d="M119 82c12 12 57 13 76-1" fill="none" stroke="#E7C77F" strokeWidth="4" strokeLinecap="round"/>
+                <path d="M132 62c-3-17 8-27 23-27 10 0 18 5 20 13l-8 15Z" fill="#B72D3A"/>
+                <circle cx="155" cy="39" r="11" fill="#F1C7A4"/>
+                <path d="M143 35c1-14 20-19 30-7l-2 7Z" fill="#B72D3A"/>
+                <path d="M143 29c-3-7 4-13 12-11 6-7 17-2 17 5l-7 5Z" fill="#F5F1E8"/>
+                <circle cx="173" cy="24" r="5" fill="#F5F1E8"/>
+                <path d="M171 51c12-5 23-1 28 9l-8 8h-26Z" fill="#D4AF63"/>
+                <path d="M178 54c10-8 20-7 26 0" fill="none" stroke="#F5F1E8" strokeWidth="3" strokeLinecap="round"/>
+                <circle cx="187" cy="68" r="3" fill="#F5F1E8"/>
+              </g>
+              <g fill="#E7C77F">
+                <path d="m224 25 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
+                <circle cx="250" cy="51" r="2.5"/><circle cx="210" cy="15" r="2"/>
+              </g>
+            </svg>
+          </div>
           <div className="heroCopy reveal-item reveal-left">
             <div className="fasChristmasMessage">
               <span>THE LIGHT HAS COME</span>
