@@ -20,7 +20,7 @@
           var christmasEnd = new Date(year, 11, 26);
           var newYearStart = new Date(year, 11, 26);
           var newYearEnd = new Date(year + 1, 0, 2);
-          var isHome = (window.location.pathname.replace(/\\/+$/, "") || "/") === "/";
+          var isHome = (window.location.pathname.replace(/\/+$/, "") || "/") === "/";
           var isSeasonal = isHome &&
             ((now >= christmasStart && now < christmasEnd) ||
              (now >= newYearStart && now < newYearEnd));
