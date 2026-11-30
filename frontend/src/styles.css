@@ -25532,3 +25532,128 @@ html[data-theme="dark"] .site[data-page="home"] footer * {
     outline-offset: 3px !important;
   }
 }
+
+
+/* FAS HOMEPAGE — unify the three feature panels in evergreen.
+   Deliberately identical under light and dark preferences. */
+.site[data-page="home"] .heroNext,
+html[data-theme="light"] .site[data-page="home"] .heroNext,
+html[data-theme="dark"] .site[data-page="home"] .heroNext {
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(215,184,116,.13),transparent 38%),
+    linear-gradient(145deg,#123c2b 0%,#082d20 58%,#0b241a 100%) !important;
+  color: #fff8e9 !important;
+  border: 1px solid rgba(211,183,125,.62) !important;
+  box-shadow: 0 18px 42px rgba(0,25,17,.24), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+.site[data-page="home"] .heroNext .heroNextLabel,
+.site[data-page="home"] .heroNext .heroNextType,
+.site[data-page="home"] .heroNext .heroNextDate,
+.site[data-page="home"] .heroNext .heroNextWeekday,
+.site[data-page="home"] .heroNext .heroNextTime,
+.site[data-page="home"] .heroNext .heroEventStatus,
+.site[data-page="home"] .heroNext .heroEventStatusLabel,
+.site[data-page="home"] .heroNext .heroEventStatusDetail,
+.site[data-page="home"] .heroNext .heroNextContent,
+.site[data-page="home"] .heroNext .heroNextEmpty,
+.site[data-page="home"] .heroNext .heroNextEmpty h2,
+.site[data-page="home"] .heroNext .heroNextEmpty p,
+.site[data-page="home"] .heroNext .heroNextContent h2,
+.site[data-page="home"] .heroNext .heroNextContent p,
+html[data-theme="light"] .site[data-page="home"] .heroNext *,
+html[data-theme="dark"] .site[data-page="home"] .heroNext * {
+  color: #fff8e9 !important;
+  -webkit-text-fill-color: #fff8e9 !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .heroNext .heroNextType {
+  background: rgba(222,190,126,.15) !important;
+  border: 1px solid rgba(222,190,126,.7) !important;
+  color: #f0d69e !important;
+  -webkit-text-fill-color: #f0d69e !important;
+}
+.site[data-page="home"] .heroNext .heroNextWatermark {
+  color: rgba(240,214,158,.07) !important;
+  -webkit-text-fill-color: rgba(240,214,158,.07) !important;
+}
+
+/* Latest blog feature card */
+.site[data-page="home"] .latestBlogStrip .latestBlogInner,
+html[data-theme="light"] .site[data-page="home"] .latestBlogStrip .latestBlogInner,
+html[data-theme="dark"] .site[data-page="home"] .latestBlogStrip .latestBlogInner {
+  background:
+    radial-gradient(circle at 88% 12%,rgba(222,190,126,.13),transparent 25%),
+    linear-gradient(145deg,#123c2b 0%,#082d20 62%,#0b241a 100%) !important;
+  border: 1px solid rgba(211,183,125,.62) !important;
+  border-radius: 26px !important;
+  color: #fff8e9 !important;
+  box-shadow: 0 18px 42px rgba(0,25,17,.22), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+.site[data-page="home"] .latestBlogStrip .latestBlogInner *,
+html[data-theme="light"] .site[data-page="home"] .latestBlogStrip .latestBlogInner *,
+html[data-theme="dark"] .site[data-page="home"] .latestBlogStrip .latestBlogInner * {
+  color: #fff8e9 !important;
+  -webkit-text-fill-color: #fff8e9 !important;
+  opacity: 1 !important;
+}
+.site[data-page="home"] .latestBlogStrip .latestBlogLabel,
+.site[data-page="home"] .latestBlogStrip .latestBlogCategory {
+  color: #e6c783 !important;
+  -webkit-text-fill-color: #e6c783 !important;
+}
+.site[data-page="home"] .latestBlogStrip .latestBlogButton {
+  background: linear-gradient(120deg,#f0d69e,#c9a969) !important;
+  color: #123323 !important;
+  -webkit-text-fill-color: #123323 !important;
+  border: 1px solid #e7cb91 !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.18) !important;
+}
+.site[data-page="home"] .latestBlogStrip .latestBlogButton *,
+.site[data-page="home"] .latestBlogStrip .latestBlogButton svg {
+  color: #123323 !important;
+  stroke: #123323 !important;
+  -webkit-text-fill-color: #123323 !important;
+}
+
+/* Fellowship impact / statistics panel */
+.site[data-page="home"] .fasImpactSection,
+html[data-theme="light"] .site[data-page="home"] .fasImpactSection,
+html[data-theme="dark"] .site[data-page="home"] .fasImpactSection {
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(222,190,126,.12),transparent 42%),
+    linear-gradient(145deg,#123c2b 0%,#082d20 62%,#0b241a 100%) !important;
+  color: #fff8e9 !important;
+  border-top: 1px solid rgba(211,183,125,.48) !important;
+  border-bottom: 1px solid rgba(211,183,125,.48) !important;
+}
+.site[data-page="home"] .fasImpactSection .fasImpactHeading *,
+.site[data-page="home"] .fasImpactSection .fasImpactGrid *,
+html[data-theme="light"] .site[data-page="home"] .fasImpactSection *,
+html[data-theme="dark"] .site[data-page="home"] .fasImpactSection * {
+  color: #fff8e9 !important;
+  -webkit-text-fill-color: #fff8e9 !important;
+}
+.site[data-page="home"] .fasImpactSection .sectionLabel {
+  color: #e6c783 !important;
+  -webkit-text-fill-color: #e6c783 !important;
+}
+.site[data-page="home"] .fasImpactSection .fasImpactGrid {
+  border-color: rgba(222,190,126,.34) !important;
+}
+.site[data-page="home"] .fasImpactSection .fasImpactGrid > * {
+  border-color: rgba(222,190,126,.28) !important;
+}
+.site[data-page="home"] .fasImpactSection .fasImpactGrid strong,
+.site[data-page="home"] .fasImpactSection .fasImpactGrid .impactValue {
+  color: #e6c783 !important;
+  -webkit-text-fill-color: #e6c783 !important;
+}
+@media (max-width: 600px) {
+  .site[data-page="home"] .heroNext,
+  .site[data-page="home"] .latestBlogStrip .latestBlogInner {
+    border-radius: 22px !important;
+  }
+  .site[data-page="home"] .fasImpactSection .fasImpactGrid > * {
+    background: rgba(255,248,233,.025) !important;
+  }
+}
