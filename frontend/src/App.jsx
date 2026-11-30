@@ -5422,8 +5422,44 @@ function App() {
             <span className="fasFallingStar"></span>
             <span className="fasChristmasHorizon"></span>
           </div>
-          <div className="fasChristmasStarTrail" aria-hidden="true">
-            <span>✦</span><span>✧</span><span>·</span>
+          <div className="fasChristmasSanta" aria-hidden="true">
+            <svg viewBox="0 0 220 142" role="presentation">
+              <defs>
+                <linearGradient id="fasSantaRed" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#D94B4D"/><stop offset="1" stopColor="#861E2A"/>
+                </linearGradient>
+                <linearGradient id="fasSantaGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#F8E4A8"/><stop offset="1" stopColor="#B9873E"/>
+                </linearGradient>
+                <linearGradient id="fasSantaFur" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stopColor="#FFFFFF"/><stop offset="1" stopColor="#D9D7CF"/>
+                </linearGradient>
+                <filter id="fasSantaGlow"><feGaussianBlur stdDeviation="3"/></filter>
+              </defs>
+              <ellipse cx="113" cy="126" rx="84" ry="8" fill="#071F17" opacity=".22"/>
+              <path d="M25 101c27-8 45-8 69-2 35 9 63 7 94-5l8 9c-25 23-70 27-117 14-22-6-39-6-55-2l-8-14Z" fill="url(#fasSantaRed)" stroke="url(#fasSantaGold)" strokeWidth="3"/>
+              <path d="M19 112c37 20 115 22 166-3" fill="none" stroke="#F0D28B" strokeWidth="4" strokeLinecap="round"/>
+              <path d="M37 91c16-25 47-33 78-26 18 4 29 17 35 35-31 14-82 14-113-9Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="2"/>
+              <path d="M75 62c-4-15 6-31 24-34 17-3 31 7 34 24l-5 24-42 6Z" fill="#E9B995"/>
+              <path d="M72 61c-8-21 1-43 22-49 20-6 40 7 43 28-13-7-25-9-37-2-8 5-16 13-28 23Z" fill="url(#fasSantaRed)"/>
+              <path d="M65 44c-2-11 8-19 17-17 9-11 28-10 35 2 12-1 20 10 15 20-17-8-41-8-67-5Z" fill="url(#fasSantaFur)" stroke="#D5D0C4" strokeWidth="1.5"/>
+              <circle cx="139" cy="25" r="9" fill="url(#fasSantaFur)"/>
+              <path d="M76 70c8 22 38 31 58 10-2 26-15 39-31 38-20-1-33-19-27-48Z" fill="url(#fasSantaFur)" stroke="#D5D0C4" strokeWidth="1.4"/>
+              <path d="M87 61c4-3 8-3 12 0m14 0c4-3 8-3 12 0" fill="none" stroke="#573B30" strokeWidth="2.2" strokeLinecap="round"/>
+              <ellipse cx="101" cy="69" rx="3" ry="4" fill="#34251F"/><ellipse cx="122" cy="69" rx="3" ry="4" fill="#34251F"/>
+              <path d="M106 81c5 4 10 4 15 0" fill="none" stroke="#9B5549" strokeWidth="2" strokeLinecap="round"/>
+              <path d="M137 79c15-9 25-17 29-31l10 3c-1 22-12 39-32 49Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="1.5"/>
+              <g className="fasSantaWave">
+                <path d="M159 57c7-8 12-16 17-24l9 5-13 31Z" fill="url(#fasSantaRed)" stroke="#D9B56C" strokeWidth="1.5"/>
+                <path d="M175 35c-5-5-4-12 0-16l5 8 2-16c0-4 5-4 6 0l1 13 5-11c2-4 7-1 5 3l-4 13 8-7c4-3 8 2 5 6l-10 13c-5 7-15 7-18 0Z" fill="#E9B995" stroke="#C98E73" strokeWidth="1.4" strokeLinejoin="round"/>
+                <path d="m180 34 2-6m7 7 2-7m5 7 3-5" fill="none" stroke="#C98E73" strokeWidth="1.2" strokeLinecap="round"/>
+              </g>
+              <path d="M22 90c-9-10-7-22 2-30 5 12 7 22 4 31" fill="none" stroke="#D9B56C" strokeWidth="2"/>
+              <g fill="#F1D58F">
+                <path d="m193 18 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+                <circle cx="49" cy="32" r="2.5"/><circle cx="201" cy="75" r="2"/>
+              </g>
+            </svg>
           </div>
           <div className="heroCopy reveal-item reveal-left">
             <div className="fasChristmasMessage">
