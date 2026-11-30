@@ -293,12 +293,12 @@ body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta {
   position: absolute;
   z-index: 4;
   top: 8px;
-  right: clamp(10px, 4vw, 54px);
+  left: -210px;
   width: clamp(116px, 16vw, 190px);
   height: auto;
   pointer-events: none;
   filter: drop-shadow(0 7px 12px rgba(0, 18, 12, .28));
-  animation: fasSantaFloat 4.2s ease-in-out infinite;
+  animation: fasSantaJourney 19s linear infinite;
 }
 body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta svg {
   display: block;
@@ -311,9 +311,14 @@ body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
   transform-origin: 178px 61px;
   animation: fasSantaWaveHello 1.35s ease-in-out infinite;
 }
-@keyframes fasSantaFloat {
-  0%, 100% { transform: translateY(0) rotate(-1deg); }
-  50% { transform: translateY(-7px) rotate(1deg); }
+@keyframes fasSantaJourney {
+  0% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+  12% { transform: translate3d(12vw, -5px, 0) rotate(1deg); }
+  28% { transform: translate3d(30vw, 2px, 0) rotate(-1deg); }
+  46% { transform: translate3d(50vw, -6px, 0) rotate(1deg); }
+  64% { transform: translate3d(70vw, 1px, 0) rotate(-1deg); }
+  82% { transform: translate3d(90vw, -5px, 0) rotate(1deg); }
+  100% { transform: translate3d(calc(100vw + 230px), 0, 0) rotate(-1deg); }
 }
 @keyframes fasSantaWaveHello {
   0%, 100% { transform: rotate(-8deg); }
@@ -323,16 +328,19 @@ body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
 @media (max-width: 700px) {
   body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta {
     top: 5px;
-    right: 12px;
+    left: -120px;
     width: 104px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta,
-  body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
+  body.fas-christmas-season .site[data-page="home"] .fasChristmasSanta {
     animation: none !important;
+    left: auto;
+    right: 14px;
+    transform: none;
   }
   body.fas-christmas-season .site[data-page="home"] .fasSantaWave {
+    animation: none !important;
     transform: rotate(12deg);
   }
 }
