@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <title>FAS Fellowship</title>
-  <rect width="64" height="64" fill="#003b2b"/>
-  <text x="32" y="43" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="25" font-weight="700" letter-spacing="-1.4"
-        fill="#fff8e9">FAS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>FAS — Faith Alone Saves</title>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <g fill="#111111">
+    <path d="M5 18h18v5H11v6h11v5H11v12H5z"/>
+    <path d="M43 18h16v5H48l-3 6h11v5H43l-3 12h-6l5-20z"/>
+  </g>
+  <path d="M24 25l8-8 8 8-3 3-5-5-5 5z" fill="#a51f2b"/>
+  <path d="M31 5h3v27h-3zM26 11h13v3H26z" fill="#a51f2b"/>
+  <path d="M8 47c8-8 16-8 24 0 8-8 16-8 24 0-8-3-16-2-24 5-8-7-16-8-24-5z" fill="#a51f2b"/>
 </svg>
