@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>FAS — Faith Alone Saves</title>
-  <rect width="64" height="64" fill="#ffffff"/>
-  <g fill="#111111">
-    <path d="M5 18h18v5H11v6h11v5H11v12H5z"/>
-    <path d="M43 18h16v5H48l-3 6h11v5H43l-3 12h-6l5-20z"/>
+  <title>Faith Alone Saves — FAS</title>
+  <rect width="64" height="64" fill="#fff"/>
+  <g fill="#111">
+    <path d="M5 13h21v7H13v7h12v7H13v17H5z"/>
+    <path d="M39 13h8l13 38h-9l-2.4-8H38l-2.5 8h-9z"/>
+    <path d="M43 24 40 36h7z"/>
   </g>
-  <path d="M24 25l8-8 8 8-3 3-5-5-5 5z" fill="#a51f2b"/>
-  <path d="M31 5h3v27h-3zM26 11h13v3H26z" fill="#a51f2b"/>
-  <path d="M8 47c8-8 16-8 24 0 8-8 16-8 24 0-8-3-16-2-24 5-8-7-16-8-24-5z" fill="#a51f2b"/>
+  <path d="M29 4h6v9h9v6h-9v20h-6V19h-9v-6h9z" fill="#8f171c"/>
+  <path d="M8 51c8-7 16-7 24 0 8-7 16-7 24 0" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M32 51v7" stroke="#8f171c" stroke-width="2"/>
 </svg>
