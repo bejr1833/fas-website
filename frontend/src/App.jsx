@@ -1853,20 +1853,20 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [blogPost, setBlogPost] = useState(() => {
-    const slug = window.location.pathname.replace(/^\\/blog\\//, "").replace(/\\/+$/, "");
+    const slug = window.location.pathname.slice("/blog/".length).replace(/\/+$/, "");
     return window.location.pathname.startsWith("/blog/") && slug
       ? readContentCache(`blog:${slug}`)
       : null;
   });
   const [devotionalPost, setDevotionalPost] = useState(() => {
-    const slug = window.location.pathname.replace(/^\\/devotionals\\//, "").replace(/\\/+$/, "");
+    const slug = window.location.pathname.slice("/devotionals/".length).replace(/\/+$/, "");
     return window.location.pathname.startsWith("/devotionals/") && slug
       ? readContentCache(`devotional:${slug}`)
       : null;
   });
   const [devotionalArchive, setDevotionalArchive] = useState(() => readContentCache("devotionals") || []);
   const [devotionalLoading, setDevotionalLoading] = useState(() => {
-    const slug = window.location.pathname.replace(/^\\/devotionals\\//, "").replace(/\\/+$/, "");
+    const slug = window.location.pathname.slice("/devotionals/".length).replace(/\/+$/, "");
     return window.location.pathname.startsWith("/devotionals/") && slug
       ? !readContentCache(`devotional:${slug}`)
       : false;
@@ -1878,7 +1878,7 @@ function App() {
     return new Date(now.getFullYear(), now.getMonth(), 1);
   });
   const [blogLoading, setBlogLoading] = useState(() => {
-    const slug = window.location.pathname.replace(/^\\/blog\\//, "").replace(/\\/+$/, "");
+    const slug = window.location.pathname.slice("/blog/".length).replace(/\/+$/, "");
     return window.location.pathname.startsWith("/blog/") && slug
       ? !readContentCache(`blog:${slug}`)
       : false;
