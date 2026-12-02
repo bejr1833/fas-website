@@ -1852,17 +1852,37 @@ function App() {
   const [homeContentSettled, setHomeContentSettled] = useState(Boolean(cachedHome));
   const [menuOpen, setMenuOpen] = useState(false);
   const [currentSlide, setCurrentSlide] = useState(0);
-  const [blogPost, setBlogPost] = useState(null);
-  const [devotionalPost, setDevotionalPost] = useState(null);
+  const [blogPost, setBlogPost] = useState(() => {
+    const slug = window.location.pathname.replace(/^\\/blog\\//, "").replace(/\\/+$/, "");
+    return window.location.pathname.startsWith("/blog/") && slug
+      ? readContentCache(`blog:${slug}`)
+      : null;
+  });
+  const [devotionalPost, setDevotionalPost] = useState(() => {
+    const slug = window.location.pathname.replace(/^\\/devotionals\\//, "").replace(/\\/+$/, "");
+    return window.location.pathname.startsWith("/devotionals/") && slug
+      ? readContentCache(`devotional:${slug}`)
+      : null;
+  });
   const [devotionalArchive, setDevotionalArchive] = useState(() => readContentCache("devotionals") || []);
-  const [devotionalLoading, setDevotionalLoading] = useState(false);
+  const [devotionalLoading, setDevotionalLoading] = useState(() => {
+    const slug = window.location.pathname.replace(/^\\/devotionals\\//, "").replace(/\\/+$/, "");
+    return window.location.pathname.startsWith("/devotionals/") && slug
+      ? !readContentCache(`devotional:${slug}`)
+      : false;
+  });
   const [devotionalShareStatus, setDevotionalShareStatus] = useState("");
   const [sermonShareStatus, setSermonShareStatus] = useState("");
   const [devotionMonth, setDevotionMonth] = useState(() => {
     const now = new Date();
     return new Date(now.getFullYear(), now.getMonth(), 1);
   });
-  const [blogLoading, setBlogLoading] = useState(false);
+  const [blogLoading, setBlogLoading] = useState(() => {
+    const slug = window.location.pathname.replace(/^\\/blog\\//, "").replace(/\\/+$/, "");
+    return window.location.pathname.startsWith("/blog/") && slug
+      ? !readContentCache(`blog:${slug}`)
+      : false;
+  });
   const [homeBlogLoading, setHomeBlogLoading] = useState(isHomePage && !(cachedBlog?.length));
   const [blogEngagement, setBlogEngagement] = useState({
     comments: [],
@@ -2697,14 +2717,17 @@ function App() {
     const slug = pathName.replace("/devotionals/", "").replace(/\/+$/, "");
     if (!slug) return;
 
-    setDevotionalLoading(true);
+    const cachedDevotional = readContentCache(`devotional:${slug}`);
+    if (!cachedDevotional) setDevotionalLoading(true);
     fetchJsonWithRetry(
       `${API_BASE}/api/devotionals/${encodeURIComponent(slug)}/`,
-      14,
+      2,
       `devotional:${slug}`
     )
       .then((result) => setDevotionalPost(result))
-      .catch(() => setDevotionalPost(null))
+      .catch(() => {
+        if (!cachedDevotional) setDevotionalPost(null);
+      })
       .finally(() => setDevotionalLoading(false));
   }, []);
 
@@ -2862,19 +2885,20 @@ function App() {
       return;
     }
 
-    setBlogLoading(true);
+    const cachedBlogPost = readContentCache(`blog:${slug}`);
+    if (!cachedBlogPost) setBlogLoading(true);
     loadBlogEngagement(slug);
 
     fetchJsonWithRetry(
       `${API_BASE}/api/blog/${slug}/`,
-      14,
+      2,
       `blog:${slug}`
     )
       .then((result) => {
         setBlogPost(result);
       })
       .catch(() => {
-        setBlogPost(null);
+        if (!cachedBlogPost) setBlogPost(null);
 
         const robotsMeta = document.head.querySelector('meta[name="robots"]');
         if (robotsMeta) {
