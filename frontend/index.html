@@ -18,7 +18,7 @@
           // preventing a white flash on first navigation or refresh.
           var now = new Date();
           var year = now.getFullYear();
-          var christmasStart = new Date(year, 10, 25);
+          var christmasStart = new Date(year, 10, 30);
           var christmasEnd = new Date(year, 11, 26);
           var newYearStart = new Date(year, 11, 26);
           var newYearEnd = new Date(year + 1, 0, 2);
@@ -52,7 +52,6 @@
     </style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#003b2b" />
-    <meta name="color-scheme" content="light dark" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="icon" type="image/svg+xml" href="/branding/fas-favicon.svg?v=6" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="/branding/fas-favicon.svg?v=6" />
@@ -97,6 +96,16 @@
     <title>FAS Fellowship | Christian Student Community, Bible Study & Prayer</title>
   </head>
   <body>
+    <script>
+      // Apply seasonal body classes before React can paint the homepage.
+      (function () {
+        var root = document.documentElement;
+        if (root.getAttribute("data-fas-seasonal-home") === "true") {
+          document.body.classList.add("fas-christmas-season");
+          document.body.classList.add("fas-newyear-season");
+        }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
