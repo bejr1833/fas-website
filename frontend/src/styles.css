@@ -25822,3 +25822,338 @@ html[data-theme="light"] body #root .site[data-page="home"] section.hero div.her
   color: #123b2b !important;
   stroke: #123b2b !important;
 }
+
+/* =========================================================
+   FAS RESPONSIVE PERFORMANCE PASS — DEC 2026
+   Final, low-risk overrides for narrow screens and touch devices.
+   ========================================================= */
+
+/* Prevent accidental sideways scrolling from oversized media,
+   long words, and legacy full-bleed components. */
+html, body, #root, .site {
+  width: 100%;
+  max-width: 100%;
+}
+html {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  overflow-x: clip;
+}
+img, video, iframe, canvas, svg {
+  max-width: 100%;
+}
+img, video {
+  height: auto;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+:where(h1,h2,h3,h4,p,a,button,span,li) {
+  overflow-wrap: anywhere;
+}
+:where(section,[id]) {
+  scroll-margin-top: 88px;
+}
+
+/* Tablet and compact laptop layouts. */
+@media (max-width: 1024px) {
+  .hero {
+    gap: 34px !important;
+    padding-left: 5vw !important;
+    padding-right: 5vw !important;
+  }
+  .heroNext {
+    min-width: 0;
+  }
+  .section {
+    padding-left: 5vw;
+    padding-right: 5vw;
+  }
+  .missionGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .storiesGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+/* Phones and small tablets. */
+@media (max-width: 850px) {
+  .navbar {
+    min-height: 66px;
+    height: auto;
+    padding: 10px 18px;
+    gap: 12px;
+  }
+  .brand img {
+    width: 70px;
+    max-height: 48px;
+    object-fit: contain;
+  }
+  .menuBtn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+  .navbar nav.mobileOpen {
+    max-height: min(78svh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 14px 18px max(20px, env(safe-area-inset-bottom));
+  }
+  .navbar nav.mobileOpen a {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+  }
+  .hero {
+    grid-template-columns: minmax(0,1fr) !important;
+    min-height: 0;
+    gap: 28px !important;
+    padding: 46px 22px 34px !important;
+  }
+  .heroCopy {
+    min-width: 0;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 9vw, 58px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.045em !important;
+  }
+  .hero p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .heroNext {
+    width: 100%;
+    min-height: 0;
+    padding: 22px;
+  }
+  .section {
+    padding: 64px 22px;
+  }
+  .darkSection {
+    padding: 64px 22px;
+  }
+  .supportSection {
+    padding: 58px 22px;
+  }
+  .homepageSlideshow {
+    width: calc(100% - 36px);
+    padding-bottom: 54px;
+  }
+  .slideshowFrame {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .slide > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+  }
+  .eventCard {
+    min-width: 0;
+    gap: 14px;
+    padding: 17px;
+  }
+  .eventCard > * {
+    min-width: 0;
+  }
+  .galleryGrid,
+  .pillars,
+  .storyGrid,
+  .storiesGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .contactForm,
+  .contactFormGrid,
+  .supportLinks {
+    min-width: 0;
+  }
+  .contactForm input,
+  .contactForm textarea,
+  .contactForm select {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .reveal-left,
+  .reveal-right,
+  .reveal-up,
+  .reveal-section,
+  .reveal-item {
+    transform: none !important;
+    transition: opacity 180ms ease !important;
+  }
+  .stagger-group > .reveal-item:nth-child(n) {
+    transition-delay: 0ms !important;
+  }
+}
+
+/* Small phones: one-column reading flow and comfortable controls. */
+@media (max-width: 600px) {
+  .hero {
+    padding: 38px 18px 28px !important;
+    gap: 24px !important;
+  }
+  .hero h1 {
+    font-size: clamp(34px, 10.5vw, 48px) !important;
+  }
+  .heroActions {
+    align-items: stretch;
+    width: 100%;
+  }
+  .heroActions > a,
+  .heroActions > button {
+    min-height: 46px;
+    justify-content: center;
+  }
+  .heroMeta {
+    flex-wrap: wrap;
+    line-height: 1.5;
+  }
+  .heroNext {
+    padding: 19px;
+    border-radius: 18px !important;
+  }
+  .heroNextDate strong {
+    font-size: 42px;
+  }
+  .section,
+  .darkSection,
+  .supportSection {
+    padding: 52px 18px;
+  }
+  .sectionTop {
+    gap: 14px;
+  }
+  .section h2,
+  .darkSection h2,
+  .supportSection h2 {
+    font-size: clamp(29px, 8.2vw, 40px);
+    line-height: 1.08;
+  }
+  .introGrid {
+    gap: 14px;
+  }
+  .pillars,
+  .missionGrid,
+  .storyGrid,
+  .storiesGrid,
+  .galleryGrid,
+  .supportLinks {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .pillars article,
+  .missionGrid > div,
+  .storyCard {
+    padding: 21px;
+  }
+  .eventCard {
+    grid-template-columns: 56px minmax(0,1fr);
+    gap: 12px;
+    padding: 14px;
+    border-radius: 14px;
+  }
+  .eventDate {
+    width: 54px;
+    height: 58px;
+    border-radius: 12px;
+  }
+  .eventDate strong {
+    font-size: 20px;
+  }
+  .eventCard h3 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+  .eventCard p {
+    line-height: 1.5;
+  }
+  .emptyState {
+    padding: 25px 18px;
+    text-align: center;
+  }
+  .homepageSlideshow {
+    width: calc(100% - 28px);
+    padding-top: 12px;
+    padding-bottom: 42px;
+  }
+  .slideshowFrame {
+    aspect-ratio: 3 / 4;
+    border-radius: 16px;
+  }
+  .slideOverlay {
+    padding: 52px 15px 22px;
+  }
+  .slideOverlay h3 {
+    font-size: 19px;
+    line-height: 1.2;
+  }
+  .slideOverlay p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .slideArrow {
+    width: 36px;
+    height: 36px;
+  }
+  .slideDots {
+    bottom: 10px;
+  }
+  .supportLinks a {
+    min-height: 46px;
+  }
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 28px 18px calc(28px + env(safe-area-inset-bottom));
+  }
+  footer div:last-child {
+    align-items: flex-start;
+    line-height: 1.6;
+  }
+  .contactSubmitBtn,
+  .primaryBtn,
+  .navCta {
+    min-height: 46px;
+  }
+  input, select, textarea {
+    font-size: 16px !important; /* prevents iOS focus zoom */
+  }
+}
+
+/* Respect reduced motion and avoid expensive hover effects on touch. */
+@media (hover: none), (pointer: coarse) {
+  .eventCard:hover,
+  .storyCard:hover,
+  .pillars article:hover,
+  .missionGrid > div:hover,
+  .galleryGrid img:hover,
+  .heroNextLink:hover {
+    transform: none !important;
+    box-shadow: inherit;
+  }
+  .galleryGrid img,
+  .storyPhoto img {
+    transition: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
