@@ -2020,22 +2020,13 @@ function App() {
   }, [data.slides.length]);
 
   useEffect(() => {
-    // Permanently clear expired seasonal body state left by earlier builds.
-    document.body.classList.remove("fas-christmas-season", "fas-newyear-season");
-    document.documentElement.removeAttribute("data-fas-seasonal-home");
-
     const theme = darkMode ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", theme);
 
     // Keep the mobile browser chrome aligned with the selected website theme.
     const themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) {
-      const isSeasonalHome =
-        document.documentElement.getAttribute("data-fas-seasonal-home") === "true";
-      themeColor.setAttribute(
-        "content",
-        isSeasonalHome ? "#003b2b" : darkMode ? "#111112" : "#FFFCF8"
-      );
+      themeColor.setAttribute("content", darkMode ? "#111112" : "#FFFCF8");
     }
 
     try {
