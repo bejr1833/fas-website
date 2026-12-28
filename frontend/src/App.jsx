@@ -5510,13 +5510,7 @@ function App() {
               <g fill="#F5D88E"><circle cx="47" cy="56" r="3"/><path d="m242 25 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
             </svg>
           </div>
-          <div className="heroCopy reveal-item reveal-left">
-            <div className="fasChristmasMessage">
-              <span>THE LIGHT HAS COME</span>
-              <strong>“For unto us a Child is born.”</strong>
-              <small>ISAIAH 9:6</small>
-            </div>
-            <span className="eyebrow">
+          <div className="heroCopy reveal-item reveal-left"><span className="eyebrow">
               FAITH - FELLOWSHIP - TRUTH
             </span>
 
