@@ -5421,7 +5421,8 @@ function App() {
       </header>
 
       <main id="top">
-        <div className="heroCopy reveal-item reveal-left"><span className="eyebrow">
+        <section className="hero reveal-section">
+          <div className="heroCopy reveal-item reveal-left"><span className="eyebrow">
               FAITH - FELLOWSHIP - TRUTH
             </span>
 
