@@ -2020,6 +2020,10 @@ function App() {
   }, [data.slides.length]);
 
   useEffect(() => {
+    // Permanently clear expired seasonal body state left by earlier builds.
+    document.body.classList.remove("fas-christmas-season", "fas-newyear-season");
+    document.documentElement.removeAttribute("data-fas-seasonal-home");
+
     const theme = darkMode ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", theme);
 
