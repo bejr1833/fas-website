@@ -1791,29 +1791,6 @@ function MediaPage({ data, darkMode, toggleDarkMode }) {
 }
 
 function App() {
-  // Seasonal themes: Christmas (Nov 30–Dec 25), New Year (Dec 26–Jan 1),
-  // then automatically restore the original FAS theme from Jan 2.
-  useEffect(() => {
-    const updateSeasonTheme = () => {
-      const now = new Date();
-      const year = now.getFullYear();
-      const christmasStart = new Date(year, 10, 30);
-      const christmasEnd = new Date(year, 11, 26);
-      const newYearStart = new Date(year, 11, 26);
-      const newYearEnd = new Date(year + 1, 0, 2);
-      const isHomePage = (window.location.pathname.replace(/\/+$/, "") || "/") === "/";
-      const isChristmas = isHomePage && now >= christmasStart && now < christmasEnd;
-      const isNewYear = isHomePage && now >= newYearStart && now < newYearEnd;
-      document.body.classList.toggle("fas-christmas-season", isChristmas);
-      document.body.classList.toggle("fas-newyear-season", isNewYear);
-    };
-    updateSeasonTheme();
-    const timer = window.setInterval(updateSeasonTheme, 60 * 1000);
-    return () => {
-      window.clearInterval(timer);
-      document.body.classList.remove("fas-christmas-season", "fas-newyear-season");
-    };
-  }, []);
   const ebookCarouselRef = useRef(null);
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
   const isHomePage = currentPath === "/";
