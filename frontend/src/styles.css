@@ -26157,3 +26157,33 @@ button, a {
     transition-duration: .01ms !important;
   }
 }
+
+/* POST-SEASON RESET — hard override for cached/legacy seasonal markup.
+   Keep the established original FAS midnight-blue hero palette. */
+body.fas-christmas-season,
+body.fas-newyear-season {
+  background: var(--page-bg, #f7f6f2) !important;
+}
+body .site[data-page="home"] #top > .hero {
+  background:
+    radial-gradient(ellipse at 72% 32%, rgba(67, 93, 130, .24), transparent 42%),
+    radial-gradient(ellipse at 50% 100%, rgba(24, 54, 91, .18), transparent 55%),
+    linear-gradient(145deg, #101f38 0%, #142b49 52%, #172b43 100%) !important;
+}
+body .site[data-page="home"] #top > .hero::before {
+  border-color: rgba(190, 157, 91, .16) !important;
+}
+body .site[data-page="home"] #top > .hero::after {
+  border-color: rgba(190, 157, 91, .045) !important;
+  box-shadow: 0 0 0 38px rgba(190, 157, 91, .018), 0 0 0 78px rgba(190, 157, 91, .012) !important;
+}
+.fasChristmasSky,
+.fasChristmasSanta,
+.fasChristmasMessage,
+.fasBethlehemStar,
+.fasFallingStar,
+.fasChristmasHorizon,
+.fasMangerScene,
+.fasChristmasStarField {
+  display: none !important;
+}
