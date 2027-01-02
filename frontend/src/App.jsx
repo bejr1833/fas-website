@@ -4723,6 +4723,10 @@ function App() {
                 </nav>
               )}
               <div className="devotionalFooter">FAITH · FELLOWSHIP · TRUTH <span>FAS</span></div>
+              <p className="devotionalCredit">
+                IRV Telugu Scripture, where used: © 2017, 2019 Bridge Connectivity Solutions,{" "}
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+              </p>
             </article>
           )}
         </main>
