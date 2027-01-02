@@ -1,0 +1,103 @@
+/* FAS devotional reader: word meanings, quotations, listening, notes.
+   Some rules need !important because the mobile rules in styles.css use it. */
+
+.devotionalArticle{--reader-scale:1;--reader-accent:#8d6a24;--reader-line:rgba(141,106,36,.3);--reader-surface:#fff;--reader-text:#2c302d}
+html[data-theme="dark"] .devotionalArticle{--reader-accent:#dcbf80;--reader-line:rgba(220,191,128,.3);--reader-surface:#1b1d1c;--reader-text:#eeeae0}
+
+/* Progress */
+.readerProgress{position:fixed;inset:0 0 auto;height:3px;z-index:30;pointer-events:none}
+.readerProgress span{display:block;height:100%;background:linear-gradient(90deg,#9d2f2f,#c79a45);transform:scaleX(0);transform-origin:left}
+
+/* Toolbar */
+.readerToolbar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px auto 0}
+.readerToolbar button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border:1px solid var(--reader-line);border-radius:999px;background:var(--reader-surface);color:var(--reader-text);font:700 13px "DM Sans",system-ui,sans-serif;cursor:pointer;transition:border-color .18s ease,background-color .18s ease}
+.readerToolbar button svg{color:var(--reader-accent)}
+.readerToolbar button:hover:not(:disabled){border-color:var(--reader-accent)}
+.readerToolbar button:disabled{opacity:.45;cursor:default}
+.readerSizes{display:inline-flex}
+.readerSizes button{min-width:48px;padding:0 12px}
+.readerSizes button:first-child{border-radius:999px 0 0 999px}
+.readerSizes button:last-child{margin-left:-1px;border-radius:0 999px 999px 0;font-size:15px}
+.readerHint{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px auto 18px;color:#676c68;font-size:13px;line-height:1.5}
+.readerHint svg{flex:none;color:var(--reader-accent)}
+html[data-theme="dark"] .readerHint{color:#b9bdb9}
+.readerHintWord{border-bottom:2px dotted var(--reader-accent)}
+
+/* Text size */
+.devotionalArticle .devotionalBody>p{font-size:calc(17px * var(--reader-scale))!important}
+.devotionalArticle .devotionalPrayer p,
+.devotionalArticle .devotionalApplication p{font-size:calc(16px * var(--reader-scale))!important}
+.devotionalArticle .devotionalScripture>p{font-size:calc(clamp(17px,1.9vw,24px) * var(--reader-scale))!important}
+.devotionalArticle .devotionalTeluguVerse p{font-size:calc(clamp(16px,1.7vw,19px) * var(--reader-scale))!important}
+.devotionalArticle .devotionalPrayer p+p,
+.devotionalArticle .devotionalApplication p+p{margin-top:12px!important}
+
+/* Words with meanings. Resets undo label styles that target every span. */
+.devotionalArticle .readerWord{display:inline!important;margin:0!important;color:inherit!important;font:inherit!important;letter-spacing:inherit!important;text-transform:none!important;border-bottom:2px dotted var(--reader-accent);cursor:help;transition:background-color .18s ease}
+.devotionalArticle .readerWord:hover{background:rgba(199,154,69,.18)}
+
+/* Quotations */
+.devotionalArticle .readerQuote{font-style:italic}
+.devotionalBody .readerQuote--long{font-family:"Playfair Display",Georgia,serif;font-size:1.06em;font-weight:500;color:#6d4f16}
+html[data-theme="dark"] .devotionalBody .readerQuote--long{color:#ecd29b}
+
+/* Point headings and the "Think about it!" moment */
+.devotionalArticle .readerPoint{display:flex;align-items:center;gap:13px;margin:36px 0 13px;color:var(--reader-text);font-family:"Playfair Display",Georgia,serif;font-size:calc(23px * var(--reader-scale));font-weight:600;line-height:1.25;letter-spacing:-.01em;text-align:left}
+.readerPointNumber{flex:none;display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--reader-accent);border-radius:50%;color:var(--reader-accent);font-size:16px;letter-spacing:0}
+.devotionalArticle .devotionalBody>p.readerThink{margin:30px 0!important;padding:20px 22px;border-radius:16px;background:rgba(199,154,69,.12);color:var(--reader-text);font-weight:500}
+
+/* Listening */
+.devotionalArticle .readerSpeaking{border-radius:8px;background:rgba(199,154,69,.2)!important;box-shadow:0 0 0 7px rgba(199,154,69,.2)}
+
+/* Notes */
+.readerNotes{margin-top:35px;padding:24px;border:1px solid var(--reader-line);border-radius:18px;background:var(--reader-surface)}
+.devotionalArticle .readerNotes h2{display:flex;align-items:center;gap:9px;margin:0;color:var(--reader-text);font:700 17px "DM Sans",system-ui,sans-serif;letter-spacing:0}
+.readerNotes h2 svg{color:var(--reader-accent)}
+.readerNotes p{margin:7px 0 14px;color:#676c68;font-size:14px;line-height:1.6}
+html[data-theme="dark"] .readerNotes p{color:#b9bdb9}
+.readerNotes textarea{display:block;box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--reader-line);border-radius:12px;background:transparent;color:var(--reader-text);font:400 16px/1.65 "DM Sans",system-ui,sans-serif;resize:vertical}
+.readerNotes textarea::placeholder{color:#747a75;opacity:1}
+html[data-theme="dark"] .readerNotes textarea::placeholder{color:#a2a7a3}
+.readerNotesStatus{display:block;min-height:20px;margin-top:8px;color:var(--reader-accent);font-size:13px}
+
+/* Meaning card */
+.readerCardLayer{position:fixed;inset:0;z-index:60}
+.readerCard{position:absolute;box-sizing:border-box;width:340px;max-height:min(380px,42vh);overflow:auto;padding:18px 20px 20px;border:1px solid var(--reader-line);border-radius:18px;background:var(--reader-surface);color:var(--reader-text);text-align:left;box-shadow:0 20px 55px rgba(0,0,0,.24);animation:readerRise .18s ease-out}
+.readerCard:focus,.readerPicture:focus{outline:none}
+.readerDialogTop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.devotionalArticle .readerDialogTop h2{margin:0;color:var(--reader-text);font-family:"Playfair Display",Georgia,serif;font-size:23px;font-weight:600;line-height:1.25;letter-spacing:0;overflow-wrap:anywhere}
+.readerClose{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:-6px -10px -6px 0;padding:0;border:0;border-radius:50%;background:transparent;color:inherit;cursor:pointer}
+.readerCard p{margin:8px 0 0;font-size:16px;line-height:1.6}
+.readerCard .readerCardTelugu{margin-top:13px;padding-top:12px;border-top:1px solid var(--reader-line);color:var(--reader-accent);font-family:"Noto Sans Telugu","Nirmala UI",system-ui,sans-serif;font-size:18px;font-weight:600}
+.readerCard ul{display:grid;gap:10px;margin:10px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.55}
+.readerCard li em{color:var(--reader-accent)}
+.readerCardSource{display:inline-block;margin-top:13px;color:inherit;font-size:12px;opacity:.8}
+.readerRetry{min-height:44px;margin-top:12px;padding:0 18px;border:1px solid var(--reader-accent);border-radius:999px;background:transparent;color:inherit;font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer}
+.readerLookup{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:55;display:inline-flex;align-items:center;gap:9px;max-width:calc(100vw - 32px);min-height:48px;padding:0 20px;border:0;border-radius:999px;background:#211c15;color:#f9f1df;font:700 15px "DM Sans",system-ui,sans-serif;box-shadow:0 12px 34px rgba(0,0,0,.3);transform:translateX(-50%);cursor:pointer}
+html[data-theme="dark"] .readerLookup{background:#e4c98e;color:#211c15}
+
+/* Verse picture */
+.readerOverlay{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:rgba(10,9,8,.72)}
+.readerPicture{box-sizing:border-box;width:min(400px,100%);max-height:100%;overflow:auto;padding:18px 20px 20px;border-radius:20px;background:var(--reader-surface);color:var(--reader-text);text-align:left}
+.readerPicture img{display:block;width:auto;max-width:100%;height:auto;max-height:60vh;margin:14px auto 0;border-radius:12px}
+.readerPictureActions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.readerPictureActions>*{flex:1;display:grid;place-items:center;min-height:46px;padding:0 14px;border:1px solid var(--reader-accent);border-radius:999px;background:transparent;color:inherit;font:700 14px "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.readerPictureActions>:first-child{background:#8d2929;border-color:#8d2929;color:#fff}
+
+.devotionalArticle :is(.readerWord,.readerToolbar button,.readerNotes textarea,.readerClose,.readerRetry,.readerCardSource,.readerPictureActions>*):focus-visible,
+.readerLookup:focus-visible{outline:3px solid #c79a45;outline-offset:2px}
+
+@keyframes readerRise{from{opacity:0;transform:translateY(8px)}}
+
+@media (max-width:700px){
+  .devotionalArticle .readerPoint{margin:28px 0 10px;font-size:calc(21px * var(--reader-scale))}
+  .devotionalArticle .devotionalBody>p.readerThink{margin:24px 0!important;padding:17px 18px}
+  .readerToolbar button{padding:0 14px}
+  .readerHint{align-items:flex-start;text-align:left;width:fit-content}
+  .readerHint svg{margin-top:3px}
+  .readerNotes{margin-top:20px;padding:19px 17px}
+  .readerCardLayer{background:rgba(10,9,8,.42)}
+  .readerCard{inset:auto 0 0 0!important;width:100%;max-height:70vh;padding:20px 20px calc(26px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;border-width:1px 0 0}
+}
+@media (prefers-reduced-motion:reduce){.readerCard{animation:none}}
+@media print{.readerProgress,.readerToolbar,.readerHint,.readerLookup{display:none!important}}

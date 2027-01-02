@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from "react";
+import { DevotionalBody, ReaderProgress, ReaderToolbar, WordMeanings, getReadingMinutes, renderReaderText } from "./DevotionalReader";
 const API_BASE = import.meta.env.VITE_API_BASE_URL || "https://fas-backend-eta.vercel.app";
 
 // Keep fresh content for 24h and allow up to 7 days of stale content during backend cold starts.
@@ -4613,6 +4614,8 @@ function App() {
             <div className="devotionalState"><span className="sectionLabel">FAS DAILY DEVOTIONAL</span><h1>Devotional not found</h1><p>This devotional is no longer published or could not be loaded.</p><a href="/" className="primaryBtn">Back to FAS <ArrowRight size={17} /></a></div>
           ) : (
             <article className="devotionalArticle">
+              <ReaderProgress />
+              <WordMeanings />
               <nav aria-label="Breadcrumb" style={{ maxWidth: 680, margin: "0 auto 22px", fontSize: 13, color: darkMode ? "#c8c0b2" : "#71685c" }}>
                 <ol style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8, listStyle: "none", margin: 0, padding: 0 }}>
                   <li><a href="/" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>Home</a></li>
@@ -4625,9 +4628,9 @@ function App() {
               <div className="devotionalArticleEyebrow">FAS DAILY DEVOTIONAL</div>
               <div className="devotionalArticleDate">
                 {new Date(devotionalPost.date + "T00:00:00").toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric" })}
-                <span>·</span><span>3 min read</span>
+                <span>·</span><span>{getReadingMinutes(devotionalPost)} min read</span>
               </div>
-              <h1>{devotionalPost.title}</h1>
+              <h1 data-read>{devotionalPost.title}</h1>
               <div className="devotionalByline">By <strong>{devotionalPost.author}</strong></div>
               <button
                 type="button"
@@ -4639,11 +4642,12 @@ function App() {
                 <Share2 size={16} />
                 <span>{devotionalShareStatus || "Share devotional"}</span>
               </button>
+              <ReaderToolbar post={devotionalPost} />
               <DevotionalNavigation previous={previousDevotional} next={nextDevotional} placement="top" />
               <div className="devotionalScripture">
                 <span>“</span>
-                <p>{devotionalPost.scripture_text}</p>
-                <strong className="devotionalReference devotionalReferenceEnglish">
+                <p data-read>{renderReaderText(devotionalPost.scripture_text)}</p>
+                <strong data-read className="devotionalReference devotionalReferenceEnglish">
                   {devotionalPost.scripture_reference}
                 </strong>
                 {devotionalPost.scripture_text_telugu && (
@@ -4663,25 +4667,13 @@ function App() {
                   </div>
                 )}
               </div>
-              <div className="devotionalImpact"><span>THE IMPACT</span><strong>{devotionalPost.impact_line}</strong></div>
-              <div className="devotionalBody">
-                <span className="devotionalBodyLabel">REFLECTION</span>
-                {devotionalPost.reflection.split(/\r?\n\s*\r?\n/).filter(Boolean).map((paragraph, index) => <p key={index}>{paragraph.trim()}</p>)}
-                <div className="devotionalPrayer">
-                  <div className="devotionalPanelHeading">
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11Z" /><path d="M8 12h8M12 8v8" /></svg>
-                    <span>PRAYER</span>
-                  </div>
-                  {devotionalPost.prayer.split(/\r?\n\s*\r?\n/).filter(Boolean).map((paragraph, index) => <p key={index}>{paragraph.trim()}</p>)}
-                </div>
-                {devotionalPost.application && <div className="devotionalApplication">
-                  <div className="devotionalPanelHeading">
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17.5 9 11l4 4 8-9" /><path d="M15 6h6v6" /><path d="M4 21h16" /></svg>
-                    <span>LIVE IT OUT</span>
-                  </div>
-                  <p>{devotionalPost.application}</p>
-                </div>}
-              </div>
+              <div className="devotionalImpact"><span>THE IMPACT</span><strong data-read>{renderReaderText(devotionalPost.impact_line)}</strong></div>
+              <DevotionalBody
+                slug={devotionalPost.slug}
+                reflection={devotionalPost.reflection}
+                prayer={devotionalPost.prayer}
+                application={devotionalPost.application}
+              />
               <DevotionalNavigation previous={previousDevotional} next={nextDevotional} placement="bottom" />
               {devotionalNavigationItems.filter((item) => item.slug !== currentDevotionalSlug).length > 0 && (
                 <nav
